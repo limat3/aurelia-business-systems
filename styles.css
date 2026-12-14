@@ -1,0 +1,216 @@
+:root {
+  --bg: #070913;
+  --bg-elevated: rgba(15, 23, 42, 0.72);
+  --bg-panel: rgba(17, 24, 39, 0.62);
+  --border: rgba(255, 255, 255, 0.12);
+  --border-strong: rgba(255, 255, 255, 0.22);
+  --text: #f8fafc;
+  --text-muted: #94a3b8;
+  --accent-sky: #38bdf8;
+  --accent-indigo: #6366f1;
+  --accent-violet: #a855f7;
+  --accent-gold: #fbbf24;
+  --accent-emerald: #34d399;
+}
+
+html.light {
+  --bg: #eef2ff;
+  --bg-elevated: rgba(255, 255, 255, 0.78);
+  --bg-panel: rgba(255, 255, 255, 0.72);
+  --border: rgba(15, 23, 42, 0.1);
+  --border-strong: rgba(79, 70, 229, 0.25);
+  --text: #0f172a;
+  --text-muted: #475569;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.blackhole-active,
+body.blackhole-active * {
+  cursor: none !important;
+}
+
+/* macOS Ambient Wallpaper Orbs */
+.macos-wallpaper-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 15% 18%, rgba(56, 189, 248, 0.18), transparent 42%),
+    radial-gradient(circle at 85% 22%, rgba(168, 85, 247, 0.18), transparent 44%),
+    radial-gradient(circle at 52% 88%, rgba(251, 191, 36, 0.12), transparent 46%),
+    var(--bg);
+}
+
+html.light .macos-wallpaper-bg {
+  background:
+    radial-gradient(circle at 15% 18%, rgba(56, 189, 248, 0.24), transparent 45%),
+    radial-gradient(circle at 85% 22%, rgba(168, 85, 247, 0.18), transparent 45%),
+    radial-gradient(circle at 52% 88%, rgba(251, 191, 36, 0.16), transparent 48%),
+    var(--bg);
+}
+
+/* Blackhole Canvas */
+#blackhole-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+/* macOS Glass Surface */
+.macos-glass {
+  background: var(--bg-panel);
+  backdrop-filter: blur(22px) saturate(160%);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  border: 1px solid var(--border);
+  box-shadow: 0 20px 50px -15px rgba(2, 6, 23, 0.55);
+}
+
+html.light .macos-glass {
+  box-shadow: 0 20px 50px -18px rgba(79, 70, 229, 0.16);
+}
+
+/* macOS Menu Bar */
+.macos-menubar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  height: 36px;
+  padding: 0 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 500;
+  background: rgba(9, 13, 26, 0.72);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border-bottom: 1px solid var(--border);
+}
+
+html.light .macos-menubar {
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.traffic-lights {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.traffic-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 999px;
+  display: inline-block;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.15);
+}
+
+.dot-red { background: #ff5f57; }
+.dot-yellow { background: #febc2e; }
+.dot-green { background: #28c840; }
+
+/* Animations for "GIF-like" Live UI Loops */
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-7px); }
+}
+
+@keyframes pulseRing {
+  0% { transform: scale(0.92); opacity: 0.75; }
+  70% { transform: scale(1.16); opacity: 0; }
+  100% { transform: scale(1.16); opacity: 0; }
+}
+
+@keyframes slideProgress {
+  0% { width: 18%; }
+  50% { width: 88%; }
+  100% { width: 18%; }
+}
+
+@keyframes tickerScroll {
+  0% { transform: translateY(0); }
+  33% { transform: translateY(-33.3%); }
+  66% { transform: translateY(-66.6%); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes cardSlideIn {
+  from { opacity: 0; transform: translateY(8px) scale(0.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.anim-float {
+  animation: floatSlow 5s ease-in-out infinite;
+}
+
+.anim-pulse-ring {
+  animation: pulseRing 2.4s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
+}
+
+.anim-progress {
+  animation: slideProgress 4.2s ease-in-out infinite;
+}
+
+.tab-panel {
+  display: none;
+}
+
+.tab-panel.active {
+  display: block;
+  animation: cardSlideIn 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* macOS Dock Pill */
+.dock-tab {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 15px;
+  border-radius: 14px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-muted);
+  border: 1px solid transparent;
+  background: transparent;
+  transition: all 0.22s ease;
+  white-space: nowrap;
+}
+
+.dock-tab:hover {
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateY(-2px);
+}
+
+html.light .dock-tab:hover {
+  background: rgba(79, 70, 229, 0.08);
+}
+
+.dock-tab.active {
+  color: #ffffff;
+  background: linear-gradient(135deg, #0ea5e9, #4f46e5, #7c3aed);
+  border-color: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 22px -6px rgba(79, 70, 229, 0.6);
+}
