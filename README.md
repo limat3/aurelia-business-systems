@@ -1,4 +1,6 @@
 <div align="center">
+  <img src="./assets/aurelia-logo.svg" alt="Aurelia Business Systems Logo" width="56" height="56" />
+  <br /><br />
   <img src="./assets/aurelia-banner.jpg" alt="Aurelia Business Systems — Two Engines. One Ecosystem." width="100%" />
 
   <br /><br />
