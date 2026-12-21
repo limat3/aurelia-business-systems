@@ -60,7 +60,7 @@
           Book Your <span class="text-[#38BDF8]">Car Dealership</span> Demo
         </h1>
         <p class="max-w-xl mx-auto text-sm sm:text-base opacity-75 leading-relaxed">
-          Enter your showroom details to schedule a live 30-minute Google Meet walkthrough with <strong>Tamilselvan N</strong> — connected directly to <code>itamilselvannts@gmail.com</code>.
+          Pick your preferred date and time to schedule a live 30-minute Google Meet walkthrough directly on <strong>Tamilselvan N</strong>'s Google Calendar (<code>itamilselvannts@gmail.com</code>).
         </p>
       </header>
 
@@ -69,11 +69,8 @@
         <div id="pill-step-1" class="rounded-full border border-[#F97316]/60 bg-[#F97316]/20 px-3 py-2 text-[#FFB36B]">
           1 · Dealership Details
         </div>
-        <div id="pill-step-2" class="hidden rounded-full border border-white/15 bg-white/[0.04] px-3 py-2 opacity-60">
-          2 · Email OTP
-        </div>
-        <div id="pill-step-3" class="rounded-full border border-white/15 bg-white/[0.04] px-3 py-2 opacity-60">
-          2 · Google Meet
+        <div id="pill-step-2" class="rounded-full border border-white/15 bg-white/[0.04] px-3 py-2 opacity-60">
+          2 · Google Calendar + Meet
         </div>
       </div>
 
@@ -82,7 +79,7 @@
         <form id="demo-details-form" class="space-y-5" novalidate>
           <div class="border-b border-white/10 pb-4">
             <h2 class="font-display text-2xl font-bold">Tell us about your showroom</h2>
-            <p class="text-xs opacity-70 mt-1">We'll tailor the live walkthrough to your branch count and workflow.</p>
+            <p class="text-xs opacity-70 mt-1">We'll prepare the live Google Meet walkthrough around your branch setup.</p>
           </div>
 
           <div id="error-1" role="alert" class="hidden rounded-xl border border-rose-500/40 bg-rose-500/10 px-4 py-3 text-sm text-rose-200"></div>
@@ -97,7 +94,7 @@
               <input id="dealershipName" name="dealershipName" type="text" required placeholder="e.g. Apex Motors" class="inst-input" />
             </div>
             <div>
-              <label for="email" class="inst-label">Work Email (for OTP &amp; Meet) *</label>
+              <label for="email" class="inst-label">Email Address (for Meet Invite) *</label>
               <input id="email" name="email" type="email" required placeholder="owner@dealership.com" class="inst-input" />
             </div>
             <div>
@@ -155,69 +152,24 @@
           </div>
 
           <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <span class="text-xs opacity-65">Instant Google Meet invite · No spam, direct with Tamilselvan N.</span>
-            <button id="send-otp-btn" type="submit" class="btn-gold px-7 py-3 text-sm">
-              Continue to Google Meet →
+            <span class="text-xs opacity-65">Direct Google Calendar + Meet invite · Connected to Tamilselvan N.</span>
+            <button type="submit" class="btn-gold px-7 py-3 text-sm">
+              Schedule Google Meet →
             </button>
           </div>
         </form>
       </section>
 
-      <!-- STEP 2: Email OTP Verification -->
-      <section id="step-2" class="hidden inst-card inst-card-gold rounded-2xl p-6 sm:p-8 space-y-5">
-        <div class="border-b border-white/10 pb-4 flex items-center justify-between gap-3">
-          <div>
-            <h2 class="font-display text-2xl font-bold">Verify Your Email</h2>
-            <p class="text-xs opacity-75 mt-1">
-              Enter the 6-digit OTP sent to <strong id="otp-email-display" class="text-[#FF9E44]"></strong>
-            </p>
-          </div>
-          <button id="edit-details-btn" type="button" class="text-xs text-[#7DD3FC] hover:underline">
-            Edit details
-          </button>
-        </div>
-
-        <div id="otp-status" class="hidden rounded-xl border border-[#38BDF8]/35 bg-[#38BDF8]/10 px-4 py-3 text-xs text-[#7DD3FC]"></div>
-        <div id="error-2" role="alert" class="hidden rounded-xl border border-rose-500/40 bg-rose-500/10 px-4 py-3 text-sm text-rose-200"></div>
-
-        <form id="otp-verify-form" class="space-y-4" novalidate>
-          <div>
-            <label for="otpCode" class="inst-label">6-Digit Verification OTP *</label>
-            <input
-              id="otpCode"
-              type="text"
-              inputmode="numeric"
-              maxlength="6"
-              placeholder="Enter 6-digit OTP"
-              class="inst-input text-center font-mono-label text-xl tracking-[0.4em]"
-            />
-          </div>
-
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <button id="resend-otp-btn" type="button" class="btn-outline px-5 py-2.5 text-xs">
-              Resend OTP
-            </button>
-            <button id="verify-otp-btn" type="submit" class="btn-cyan px-7 py-3 text-sm">
-              Verify &amp; Schedule Google Meet →
-            </button>
-          </div>
-        </form>
-
-        <div class="pt-3 border-t border-white/10 text-center">
-          <button id="skip-to-meet-btn" type="button" class="hidden text-xs text-white/65 hover:text-white underline">
-            OTP email service not configured yet? Continue directly to Google Meet Calendar →
-          </button>
-        </div>
-      </section>
-
-      <!-- STEP 3: Google Meet Scheduling -->
-      <section id="step-3" class="hidden inst-card inst-card-cyan rounded-2xl p-6 sm:p-8 space-y-6">
+      <!-- STEP 2: Direct Google Calendar & Meet Booking -->
+      <section id="step-2" class="hidden inst-card inst-card-cyan rounded-2xl p-6 sm:p-8 space-y-6">
         <div class="text-center space-y-2">
           <div class="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-2xl border border-[#38BDF8]/40 bg-[#38BDF8]/15 text-[#7DD3FC] text-xl">
             ✓
           </div>
-          <h2 class="font-display text-3xl font-bold">Schedule Your Google Meet</h2>
-          <p id="verified-banner" class="text-sm opacity-80"></p>
+          <h2 class="font-display text-3xl font-bold">Confirm Your Google Meet Slot</h2>
+          <p class="text-sm opacity-80">
+            Click below to open Google Calendar with your slot and <strong>itamilselvannts@gmail.com</strong> pre-filled.
+          </p>
         </div>
 
         <div id="booking-summary" class="rounded-xl border border-white/12 bg-black/25 p-5 text-xs space-y-2 leading-relaxed"></div>
@@ -232,13 +184,16 @@
             Open Google Calendar + Meet Invite →
           </a>
           <a id="mailto-confirm-link" href="#" class="btn-gold px-6 py-3.5 text-sm text-center">
-            Send Confirmation to Tamilselvan N
+            Email Summary to Tamilselvan N
           </a>
         </div>
 
-        <p class="text-center text-xs opacity-65">
-          Host email connected: <strong>itamilselvannts@gmail.com</strong> · Inside Google Calendar, click <strong>“Add Google Meet video conferencing”</strong> and hit Save to send the invite to both of you.
-        </p>
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-2 pt-3 border-t border-white/10 text-xs opacity-70">
+          <span>Host calendar: <strong>itamilselvannts@gmail.com</strong> (auto Google Meet enabled)</span>
+          <button id="edit-details-btn" type="button" class="text-[#7DD3FC] hover:underline">
+            ← Edit details
+          </button>
+        </div>
       </section>
 
       <footer class="pt-4 text-center text-xs opacity-60">
@@ -249,32 +204,16 @@
     <script src="./blackhole.js"></script>
     <script>
       (function () {
-        // Optional: Paste your free Google Calendar Appointment Schedule URL here
-        // (Google Calendar -> Create -> Appointment schedule -> Copy booking page link)
+        // Optional: Paste your Google Calendar Appointment Schedule URL here to embed it directly in Step 2
         const GOOGLE_CALENDAR_BOOKING_URL = "";
-        const OTP_API_BASE = "https://3idiots-studio-crm.vercel.app";
         const HOST_EMAIL = "itamilselvannts@gmail.com";
-        // Flip to true after deploying /api/demo/* and setting RESEND_API_KEY in Vercel
-        const ENABLE_EMAIL_OTP = false;
 
         const step1 = document.getElementById("step-1");
         const step2 = document.getElementById("step-2");
-        const step3 = document.getElementById("step-3");
         const pill1 = document.getElementById("pill-step-1");
         const pill2 = document.getElementById("pill-step-2");
-        const pill3 = document.getElementById("pill-step-3");
-
-        const form1 = document.getElementById("demo-details-form");
-        const form2 = document.getElementById("otp-verify-form");
+        const form = document.getElementById("demo-details-form");
         const error1 = document.getElementById("error-1");
-        const error2 = document.getElementById("error-2");
-        const otpStatus = document.getElementById("otp-status");
-        const skipBtn = document.getElementById("skip-to-meet-btn");
-        const sendOtpBtn = document.getElementById("send-otp-btn");
-        const verifyOtpBtn = document.getElementById("verify-otp-btn");
-
-        let bookingData = null;
-        let otpChallengeToken = null;
 
         // Default date to tomorrow (skip Sunday)
         const dateInput = document.getElementById("demoDate");
@@ -284,61 +223,24 @@
         dateInput.min = new Date().toISOString().split("T")[0];
         dateInput.value = d.toISOString().split("T")[0];
 
-        function setActiveStep(num) {
+        function showStep(num) {
           step1.classList.toggle("hidden", num !== 1);
           step2.classList.toggle("hidden", num !== 2);
-          step3.classList.toggle("hidden", num !== 3);
 
           const activeCls = "rounded-full border border-[#F97316]/60 bg-[#F97316]/20 px-3 py-2 text-[#FFB36B]";
           const doneCls = "rounded-full border border-[#38BDF8]/50 bg-[#38BDF8]/15 px-3 py-2 text-[#7DD3FC]";
           const idleCls = "rounded-full border border-white/15 bg-white/[0.04] px-3 py-2 opacity-60";
 
-          pill1.className = num === 1 ? activeCls : num > 1 ? doneCls : idleCls;
-          pill2.className = num === 2 ? activeCls : num > 2 ? doneCls : idleCls;
-          pill3.className = num === 3 ? activeCls : idleCls;
+          pill1.className = num === 1 ? activeCls : doneCls;
+          pill2.className = num === 2 ? activeCls : idleCls;
         }
 
-        function showErr(el, msg) {
-          el.textContent = msg;
-          el.classList.remove("hidden");
-        }
-
-        function clearErr(el) {
-          el.classList.add("hidden");
-        }
-
-        async function requestOtp() {
-          otpStatus.classList.add("hidden");
-          clearErr(error2);
-          skipBtn.classList.add("hidden");
-
-          try {
-            const res = await fetch(OTP_API_BASE + "/api/demo/send-otp", {
-              method: "POST",
-              headers: { "Content-Type": "application/json" },
-              body: JSON.stringify(bookingData),
-            });
-            const data = await res.json().catch(() => ({}));
-            if (res.ok && data.ok && data.token) {
-              otpChallengeToken = data.token;
-              otpStatus.textContent = "A 6-digit OTP has been sent to " + bookingData.email + ". Please check your inbox (and spam folder).";
-              otpStatus.classList.remove("hidden");
-              return true;
-            }
-            otpStatus.textContent = data.error || "Live email OTP isn't active yet on the server. You can continue straight to Google Meet below.";
-            otpStatus.classList.remove("hidden");
-            skipBtn.classList.remove("hidden");
-            return false;
-          } catch (_) {
-            otpStatus.textContent = "Could not reach the OTP email server right now. You can continue straight to Google Meet below.";
-            otpStatus.classList.remove("hidden");
-            skipBtn.classList.remove("hidden");
-            return false;
-          }
+        function showErr(msg) {
+          error1.textContent = msg;
+          error1.classList.remove("hidden");
         }
 
         function toGoogleUtcStamp(dateStr, hhmm) {
-          // Convert IST (UTC+5:30) date/time to UTC YYYYMMDDTHHMMSSZ
           const [y, m, day] = dateStr.split("-").map(Number);
           const [hh, mm] = hhmm.split(":").map(Number);
           const istMs = Date.UTC(y, m - 1, day, hh, mm) - (5 * 60 + 30) * 60 * 1000;
@@ -348,38 +250,59 @@
           return fmt(start) + "/" + fmt(end);
         }
 
-        function openGoogleMeetStep(verified) {
-          const verifiedBanner = document.getElementById("verified-banner");
-          verifiedBanner.textContent = verified
-            ? "Email verified! Lock in your 30-minute Google Meet demo below."
-            : "Almost done — lock in your 30-minute Google Meet demo below.";
+        document.getElementById("edit-details-btn").addEventListener("click", () => showStep(1));
+
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          error1.classList.add("hidden");
+
+          const data = {
+            ownerName: form.ownerName.value.trim(),
+            dealershipName: form.dealershipName.value.trim(),
+            email: form.email.value.trim().toLowerCase(),
+            phone: form.phone.value.trim(),
+            city: form.city.value.trim(),
+            branches: form.branches.value,
+            demoDate: form.demoDate.value,
+            demoSlot: form.demoSlot.value,
+            painPoint: form.painPoint.value,
+          };
+
+          if (data.ownerName.length < 2) return showErr("Please enter your name.");
+          if (data.dealershipName.length < 2) return showErr("Please enter your dealership name.");
+          if (!data.email.includes("@")) return showErr("Please enter a valid email address.");
+          if (data.phone.length < 10) return showErr("Please enter a valid phone / WhatsApp number.");
+          if (data.city.length < 2) return showErr("Please enter your city.");
+          if (!data.demoDate) return showErr("Please pick a preferred demo date.");
+          const chosenDay = new Date(data.demoDate + "T00:00:00").getDay();
+          if (chosenDay === 0) return showErr("Demos run Monday to Saturday — please choose another date.");
 
           const summaryText =
-            "Dealership: " + bookingData.dealershipName + " (" + bookingData.branches + ")\n" +
-            "Contact: " + bookingData.ownerName + " · " + bookingData.phone + "\n" +
-            "Email: " + bookingData.email + "\n" +
-            "City: " + bookingData.city + "\n" +
-            "Preferred Slot: " + bookingData.demoDate + " at " + bookingData.demoSlot + " IST (30 min)\n" +
-            "Focus Area: " + bookingData.painPoint;
+            "Dealership: " + data.dealershipName + " (" + data.branches + ")\n" +
+            "Contact: " + data.ownerName + " · " + data.phone + "\n" +
+            "Email: " + data.email + "\n" +
+            "City: " + data.city + "\n" +
+            "Slot: " + data.demoDate + " at " + data.demoSlot + " IST (30 min)\n" +
+            "Focus Area: " + data.painPoint;
 
           document.getElementById("booking-summary").innerHTML =
-            "<div class='font-mono-label text-[11px] uppercase tracking-wider text-[#FF9E44] mb-1'>Demo Request Summary</div>" +
+            "<div class='font-mono-label text-[11px] uppercase tracking-wider text-[#FF9E44] mb-1'>Google Meet Demo Summary</div>" +
             "<div class='whitespace-pre-line opacity-85'>" + summaryText.replace(/</g, "&lt;") + "</div>";
 
-          const dates = toGoogleUtcStamp(bookingData.demoDate, bookingData.demoSlot);
+          const dates = toGoogleUtcStamp(data.demoDate, data.demoSlot);
           const gcalUrl =
             "https://calendar.google.com/calendar/render?action=TEMPLATE" +
-            "&text=" + encodeURIComponent("OneDesk 360 Car Dealership Demo — " + bookingData.dealershipName) +
+            "&text=" + encodeURIComponent("OneDesk 360 Car Dealership Demo — " + data.dealershipName) +
             "&dates=" + encodeURIComponent(dates) +
             "&details=" + encodeURIComponent(summaryText + "\n\nBooked via Aurelia Business Solutions.") +
-            "&add=" + encodeURIComponent(HOST_EMAIL + "," + bookingData.email);
+            "&add=" + encodeURIComponent(HOST_EMAIL + "," + data.email);
 
           document.getElementById("gcal-template-link").href = gcalUrl;
 
           const mailtoUrl =
             "mailto:" + HOST_EMAIL +
-            "?subject=" + encodeURIComponent("Dealership Demo Request — " + bookingData.dealershipName + " (" + bookingData.demoDate + " " + bookingData.demoSlot + " IST)") +
-            "&body=" + encodeURIComponent(summaryText + "\n\nEmail Verified: " + (verified ? "YES" : "Pending") + "\nPlease share/confirm the Google Meet link.");
+            "?subject=" + encodeURIComponent("Dealership Demo — " + data.dealershipName + " (" + data.demoDate + " " + data.demoSlot + " IST)") +
+            "&body=" + encodeURIComponent(summaryText + "\n\nPlease confirm the Google Meet invite.");
           document.getElementById("mailto-confirm-link").href = mailtoUrl;
 
           if (GOOGLE_CALENDAR_BOOKING_URL) {
@@ -387,85 +310,7 @@
             document.getElementById("gcal-embed-wrap").classList.remove("hidden");
           }
 
-          setActiveStep(3);
-        }
-
-        form1.addEventListener("submit", async function (e) {
-          e.preventDefault();
-          clearErr(error1);
-
-          const data = {
-            ownerName: form1.ownerName.value.trim(),
-            dealershipName: form1.dealershipName.value.trim(),
-            email: form1.email.value.trim().toLowerCase(),
-            phone: form1.phone.value.trim(),
-            city: form1.city.value.trim(),
-            branches: form1.branches.value,
-            demoDate: form1.demoDate.value,
-            demoSlot: form1.demoSlot.value,
-            painPoint: form1.painPoint.value,
-          };
-
-          if (data.ownerName.length < 2) return showErr(error1, "Please enter your name.");
-          if (data.dealershipName.length < 2) return showErr(error1, "Please enter your dealership name.");
-          if (!data.email.includes("@")) return showErr(error1, "Please enter a valid work email.");
-          if (data.phone.length < 10) return showErr(error1, "Please enter a valid phone / WhatsApp number.");
-          if (data.city.length < 2) return showErr(error1, "Please enter your city.");
-          if (!data.demoDate) return showErr(error1, "Please pick a preferred demo date.");
-          const chosenDay = new Date(data.demoDate + "T00:00:00").getDay();
-          if (chosenDay === 0) return showErr(error1, "Demos run Monday to Saturday — please choose another date.");
-
-          bookingData = data;
-          if (!ENABLE_EMAIL_OTP) {
-            openGoogleMeetStep(false);
-            return;
-          }
-
-          sendOtpBtn.disabled = true;
-          sendOtpBtn.textContent = "Sending OTP...";
-
-          document.getElementById("otp-email-display").textContent = data.email;
-          setActiveStep(2);
-          await requestOtp();
-
-          sendOtpBtn.disabled = false;
-          sendOtpBtn.textContent = "Continue to Google Meet →";
-        });
-
-        document.getElementById("edit-details-btn").addEventListener("click", () => setActiveStep(1));
-        document.getElementById("resend-otp-btn").addEventListener("click", () => requestOtp());
-        skipBtn.addEventListener("click", () => openGoogleMeetStep(false));
-
-        form2.addEventListener("submit", async function (e) {
-          e.preventDefault();
-          clearErr(error2);
-
-          const code = document.getElementById("otpCode").value.trim();
-          if (!/^\d{6}$/.test(code)) return showErr(error2, "Please enter the 6-digit OTP.");
-          if (!otpChallengeToken) return openGoogleMeetStep(false);
-
-          verifyOtpBtn.disabled = true;
-          verifyOtpBtn.textContent = "Verifying...";
-
-          try {
-            const res = await fetch(OTP_API_BASE + "/api/demo/verify-otp", {
-              method: "POST",
-              headers: { "Content-Type": "application/json" },
-              body: JSON.stringify({ token: otpChallengeToken, otp: code, booking: bookingData }),
-            });
-            const data = await res.json().catch(() => ({}));
-            if (res.ok && data.ok) {
-              openGoogleMeetStep(true);
-            } else {
-              showErr(error2, data.error || "Invalid or expired OTP. Please try again.");
-            }
-          } catch (_) {
-            showErr(error2, "Verification request failed. Please try again or continue directly to Google Meet.");
-            skipBtn.classList.remove("hidden");
-          } finally {
-            verifyOtpBtn.disabled = false;
-            verifyOtpBtn.textContent = "Verify & Schedule Google Meet →";
-          }
+          showStep(2);
         });
       })();
     </script>
