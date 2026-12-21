@@ -14,12 +14,12 @@
   updateClock();
   setInterval(updateClock, 15000);
 
-  // macOS Light / Dark Theme Toggle
+  // Platinum / Obsidian Theme Toggle
   const themeBtn = document.getElementById("toggle-theme");
   if (themeBtn) {
     themeBtn.addEventListener("click", () => {
-      const isLight = document.documentElement.classList.toggle("light");
-      themeBtn.textContent = isLight ? "Dark Glass" : "Light Glass";
+      const isDark = document.documentElement.classList.toggle("dark-obsidian");
+      themeBtn.textContent = isDark ? "Platinum" : "Obsidian";
     });
   }
 
@@ -63,12 +63,12 @@
       pipeEl.innerHTML = `
         <div class="flex items-center justify-between gap-3">
           <div>
-            <div class="text-[11px] text-sky-400 font-semibold uppercase tracking-wider">${item.stage}</div>
-            <div class="text-sm font-bold mt-0.5">${item.brand}</div>
+            <div class="text-[11px] text-[#F5D076] font-semibold uppercase tracking-wider">${item.stage}</div>
+            <div class="text-sm font-bold text-white mt-0.5">${item.brand}</div>
           </div>
           <div class="text-right">
             <div class="text-sm font-bold text-emerald-400">${item.value}</div>
-            <span class="inline-block rounded-full bg-white/10 px-2 py-0.5 text-[10px] font-semibold">${item.badge}</span>
+            <span class="inline-block rounded-full border border-[#D4AF37]/30 bg-[#D4AF37]/10 px-2 py-0.5 text-[10px] font-semibold text-[#F5D076]">${item.badge}</span>
           </div>
         </div>
       `;

@@ -1,26 +1,29 @@
 :root {
-  --bg: #070913;
-  --bg-elevated: rgba(15, 23, 42, 0.72);
-  --bg-panel: rgba(17, 24, 39, 0.62);
-  --border: rgba(255, 255, 255, 0.12);
-  --border-strong: rgba(255, 255, 255, 0.22);
-  --text: #f8fafc;
-  --text-muted: #94a3b8;
-  --accent-sky: #38bdf8;
-  --accent-indigo: #6366f1;
-  --accent-violet: #a855f7;
-  --accent-gold: #fbbf24;
-  --accent-emerald: #34d399;
+  --bg: #f7f6f2;
+  --bg-elevated: rgba(255, 255, 255, 0.86);
+  --bg-panel: rgba(255, 255, 255, 0.82);
+  --bg-obsidian: rgba(14, 16, 21, 0.94);
+  --border: rgba(14, 16, 21, 0.11);
+  --border-gold: rgba(184, 147, 47, 0.36);
+  --border-strong: rgba(184, 147, 47, 0.45);
+  --text: #0e1015;
+  --text-muted: rgba(14, 16, 21, 0.68);
+  --gold: #b8932f;
+  --gold-deep: #8e6f1e;
+  --gold-bright: #d4af37;
+  --gold-light: #f5d076;
+  --whatsapp: #25d366;
+  --font-display: "Cormorant Garamond", Georgia, serif;
 }
 
-html.light {
-  --bg: #eef2ff;
-  --bg-elevated: rgba(255, 255, 255, 0.78);
-  --bg-panel: rgba(255, 255, 255, 0.72);
-  --border: rgba(15, 23, 42, 0.1);
-  --border-strong: rgba(79, 70, 229, 0.25);
-  --text: #0f172a;
-  --text-muted: #475569;
+html.dark-obsidian {
+  --bg: #07080b;
+  --bg-elevated: rgba(14, 16, 21, 0.86);
+  --bg-panel: rgba(14, 16, 21, 0.78);
+  --border: rgba(212, 175, 55, 0.18);
+  --border-gold: rgba(212, 175, 55, 0.35);
+  --text: #f5f3ee;
+  --text-muted: rgba(245, 243, 238, 0.68);
 }
 
 * {
@@ -29,7 +32,7 @@ html.light {
 
 html {
   scroll-behavior: smooth;
-  font-family: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
 body {
@@ -46,24 +49,26 @@ body.blackhole-active * {
   cursor: none !important;
 }
 
-/* macOS Ambient Wallpaper Orbs */
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Platinum Editorial Ambient Background */
 .macos-wallpaper-bg {
   position: fixed;
   inset: 0;
   z-index: -2;
   overflow: hidden;
   background:
-    radial-gradient(circle at 15% 18%, rgba(56, 189, 248, 0.18), transparent 42%),
-    radial-gradient(circle at 85% 22%, rgba(168, 85, 247, 0.18), transparent 44%),
-    radial-gradient(circle at 52% 88%, rgba(251, 191, 36, 0.12), transparent 46%),
+    radial-gradient(circle at 86% 10%, rgba(212, 175, 55, 0.14), transparent 40%),
+    radial-gradient(circle at 12% 88%, rgba(14, 16, 21, 0.05), transparent 44%),
     var(--bg);
 }
 
-html.light .macos-wallpaper-bg {
+html.dark-obsidian .macos-wallpaper-bg {
   background:
-    radial-gradient(circle at 15% 18%, rgba(56, 189, 248, 0.24), transparent 45%),
-    radial-gradient(circle at 85% 22%, rgba(168, 85, 247, 0.18), transparent 45%),
-    radial-gradient(circle at 52% 88%, rgba(251, 191, 36, 0.16), transparent 48%),
+    radial-gradient(circle at 82% 14%, rgba(212, 175, 55, 0.14), transparent 42%),
+    radial-gradient(circle at 14% 86%, rgba(212, 175, 55, 0.08), transparent 42%),
     var(--bg);
 }
 
@@ -77,39 +82,49 @@ html.light .macos-wallpaper-bg {
   z-index: 9999;
 }
 
-/* macOS Glass Surface */
+/* Frosted Editorial Glass Surface (Light Platinum) */
 .macos-glass {
   background: var(--bg-panel);
-  backdrop-filter: blur(22px) saturate(160%);
-  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
   border: 1px solid var(--border);
-  box-shadow: 0 20px 50px -15px rgba(2, 6, 23, 0.55);
+  box-shadow: 0 20px 55px -20px rgba(14, 16, 21, 0.12);
 }
 
-html.light .macos-glass {
-  box-shadow: 0 20px 50px -18px rgba(79, 70, 229, 0.16);
+html.dark-obsidian .macos-glass {
+  box-shadow: 0 24px 60px -18px rgba(0, 0, 0, 0.55);
 }
 
-/* macOS Menu Bar */
+/* Signature Frosted Obsidian Glass Surface */
+.obsidian-glass {
+  background: rgba(14, 16, 21, 0.94);
+  color: #f5f3ee;
+  backdrop-filter: blur(24px) saturate(160%);
+  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  border: 1px solid rgba(212, 175, 55, 0.34);
+  box-shadow: 0 28px 90px -22px rgba(14, 16, 21, 0.34);
+}
+
+/* Editorial Top Menu Bar */
 .macos-menubar {
   position: sticky;
   top: 0;
   z-index: 50;
-  height: 36px;
-  padding: 0 18px;
+  min-height: 52px;
+  padding: 8px 20px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   font-size: 12px;
   font-weight: 500;
-  background: rgba(9, 13, 26, 0.72);
-  backdrop-filter: blur(20px) saturate(180%);
-  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  background: rgba(247, 246, 242, 0.82);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
   border-bottom: 1px solid var(--border);
 }
 
-html.light .macos-menubar {
-  background: rgba(255, 255, 255, 0.75);
+html.dark-obsidian .macos-menubar {
+  background: rgba(7, 8, 11, 0.82);
 }
 
 .traffic-lights {
@@ -119,23 +134,111 @@ html.light .macos-menubar {
 }
 
 .traffic-dot {
-  width: 11px;
-  height: 11px;
+  width: 10px;
+  height: 10px;
   border-radius: 999px;
   display: inline-block;
-  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.15);
 }
 
-.dot-red { background: #ff5f57; }
-.dot-yellow { background: #febc2e; }
-.dot-green { background: #28c840; }
+.dot-red { background: rgba(212, 175, 55, 0.85); }
+.dot-yellow { background: rgba(245, 208, 118, 0.55); }
+.dot-green { background: rgba(255, 255, 255, 0.25); }
 
-/* Animations for "GIF-like" Live UI Loops */
-@keyframes floatSlow {
-  0%, 100% { transform: translateY(0px); }
-  50% { transform: translateY(-7px); }
+/* Gold Button & Pill Utilities */
+.btn-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #d4af37, #f5d076);
+  color: #0e1015;
+  font-weight: 600;
+  border-radius: 999px;
+  box-shadow: 0 10px 28px -8px rgba(184, 147, 47, 0.45);
+  transition: transform 0.18s ease, filter 0.18s ease;
 }
 
+.btn-gold:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+.btn-obsidian {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #0e1015;
+  color: #f5d076;
+  font-weight: 600;
+  border-radius: 999px;
+  box-shadow: 0 14px 32px -10px rgba(14, 16, 21, 0.35);
+  transition: transform 0.18s ease, background-color 0.18s ease;
+}
+
+.btn-obsidian:hover {
+  background: #1b1f2a;
+  transform: translateY(-1px);
+}
+
+html.dark-obsidian .btn-obsidian {
+  background: linear-gradient(135deg, #d4af37, #f5d076);
+  color: #0e1015;
+}
+
+.btn-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #25d366;
+  color: #052e16;
+  font-weight: 600;
+  border-radius: 999px;
+  box-shadow: 0 10px 26px -10px rgba(37, 211, 102, 0.45);
+  transition: transform 0.18s ease, filter 0.18s ease;
+}
+
+.btn-whatsapp:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.pill-gold-light {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(184, 147, 47, 0.38);
+  background: rgba(184, 147, 47, 0.1);
+  color: #8e6f1e;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+}
+
+html.dark-obsidian .pill-gold-light {
+  color: #f5d076;
+}
+
+.pill-gold-dark {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 175, 55, 0.38);
+  background: rgba(212, 175, 55, 0.12);
+  color: #f5d076;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+}
+
+/* Animations */
 @keyframes pulseRing {
   0% { transform: scale(0.92); opacity: 0.75; }
   70% { transform: scale(1.16); opacity: 0; }
@@ -143,25 +246,14 @@ html.light .macos-menubar {
 }
 
 @keyframes slideProgress {
-  0% { width: 18%; }
+  0% { width: 22%; }
   50% { width: 88%; }
-  100% { width: 18%; }
-}
-
-@keyframes tickerScroll {
-  0% { transform: translateY(0); }
-  33% { transform: translateY(-33.3%); }
-  66% { transform: translateY(-66.6%); }
-  100% { transform: translateY(0); }
+  100% { width: 22%; }
 }
 
 @keyframes cardSlideIn {
-  from { opacity: 0; transform: translateY(8px) scale(0.985); }
+  from { opacity: 0; transform: translateY(8px) scale(0.988); }
   to { opacity: 1; transform: translateY(0) scale(1); }
-}
-
-.anim-float {
-  animation: floatSlow 5s ease-in-out infinite;
 }
 
 .anim-pulse-ring {
@@ -181,15 +273,15 @@ html.light .macos-menubar {
   animation: cardSlideIn 0.32s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* macOS Dock Pill */
+/* Module Dock Tabs */
 .dock-tab {
   position: relative;
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 9px 15px;
-  border-radius: 14px;
-  font-size: 12.5px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  font-size: 12px;
   font-weight: 600;
   color: var(--text-muted);
   border: 1px solid transparent;
@@ -200,17 +292,49 @@ html.light .macos-menubar {
 
 .dock-tab:hover {
   color: var(--text);
-  background: rgba(255, 255, 255, 0.08);
-  transform: translateY(-2px);
-}
-
-html.light .dock-tab:hover {
-  background: rgba(79, 70, 229, 0.08);
+  background: rgba(184, 147, 47, 0.1);
 }
 
 .dock-tab.active {
-  color: #ffffff;
-  background: linear-gradient(135deg, #0ea5e9, #4f46e5, #7c3aed);
-  border-color: rgba(255, 255, 255, 0.25);
-  box-shadow: 0 8px 22px -6px rgba(79, 70, 229, 0.6);
+  color: #f5d076;
+  background: #0e1015;
+  border-color: rgba(212, 175, 55, 0.45);
+  box-shadow: 0 8px 20px -6px rgba(14, 16, 21, 0.38);
+}
+
+html.dark-obsidian .dock-tab.active {
+  color: #0e1015;
+  background: linear-gradient(135deg, #d4af37, #f5d076);
+}
+
+/* Form Inputs inside Obsidian Glass */
+.obsidian-input {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid rgba(212, 175, 55, 0.24);
+  background: rgba(9, 11, 16, 0.9);
+  padding: 12px 14px;
+  font-size: 14px;
+  color: #f5f3ee;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.obsidian-input::placeholder {
+  color: rgba(245, 243, 238, 0.38);
+}
+
+.obsidian-input:focus {
+  border-color: rgba(212, 175, 55, 0.72);
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.16);
+}
+
+.obsidian-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(245, 243, 238, 0.72);
 }

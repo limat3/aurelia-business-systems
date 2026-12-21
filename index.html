@@ -3,16 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Aurelia Business Systems — OneDesk 360 Super-App</title>
+    <title>Aurelia Business Systems — Systems, Builders &amp; OneDesk 360</title>
     <meta
       name="description"
-      content="Aurelia Business Systems presents OneDesk 360 — Your Complete Business Solutions Engine for Sales CRM, WhatsApp & Meta Automation, Digital & IT, Events, Manpower, and GST Finance."
+      content="Aurelia Business Systems builds OneDesk 360 and Aurelia Launchpad — connecting final-year student builders with high-trust founder, operator, and investor networks."
     />
     <link rel="icon" type="image/svg+xml" href="./assets/onedesk-logo.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <script src="https://cdn.tailwindcss.com"></script>
@@ -22,128 +22,140 @@
     <div class="macos-wallpaper-bg"></div>
     <canvas id="blackhole-canvas" aria-hidden="true"></canvas>
 
-    <!-- macOS Top Menu Bar -->
+    <!-- Editorial Top Bar -->
     <header class="macos-menubar">
-      <div class="flex items-center gap-4">
-        <a href="#top" class="flex items-center gap-2 font-bold tracking-tight">
-          <img src="./assets/onedesk-logo.svg" alt="OneDesk 360" class="w-4 h-4 rounded" />
-          <span>Aurelia Business Systems</span>
+      <div class="flex items-center gap-5">
+        <a href="#top" class="flex items-baseline gap-2">
+          <span class="font-display text-xl font-semibold tracking-[0.14em]">AURELIA</span>
+          <span class="hidden sm:inline text-[9px] font-semibold uppercase tracking-[0.26em] text-[#9A7A22]">
+            Business Systems
+          </span>
         </a>
-        <span class="hidden sm:inline opacity-50">|</span>
-        <a href="#suites" class="hidden sm:inline opacity-80 hover:opacity-100">OneDesk 360</a>
-        <a href="#contact" class="hidden md:inline opacity-80 hover:opacity-100">Book Demo</a>
+        <nav class="hidden md:flex items-center gap-5 text-[11px] font-semibold uppercase tracking-[0.14em] opacity-70">
+          <a href="#launchpad" class="hover:opacity-100 transition">Launchpad</a>
+          <a href="#suites" class="hover:opacity-100 transition">OneDesk 360</a>
+          <a href="#collaborate" class="hover:opacity-100 transition">Collaborate</a>
+        </nav>
       </div>
 
-      <div class="flex items-center gap-2.5">
+      <div class="flex items-center gap-2">
         <button
           id="toggle-blackhole"
           type="button"
-          class="hidden sm:inline-flex items-center rounded-md px-2 py-0.5 border border-white/15 bg-white/5 hover:bg-white/10 text-[11px]"
+          class="hidden lg:inline-flex items-center rounded-full px-3 py-1 border border-[#B8932F]/25 bg-black/[0.03] hover:bg-black/[0.06] text-[10px] font-semibold uppercase tracking-wider"
         >
           Blackhole Pointer: ON
         </button>
         <button
           id="toggle-theme"
           type="button"
-          class="inline-flex items-center rounded-md px-2 py-0.5 border border-white/15 bg-white/5 hover:bg-white/10 text-[11px]"
+          class="inline-flex items-center rounded-full px-3 py-1 border border-[#B8932F]/30 bg-black/[0.03] hover:bg-black/[0.06] text-[10px] font-semibold uppercase tracking-wider"
         >
-          Light Glass
+          Obsidian
         </button>
-        <span id="ist-clock" class="hidden md:inline opacity-75"></span>
+        <span id="ist-clock" class="hidden xl:inline text-[11px] opacity-60 px-1"></span>
         <a
-          href="https://3idiots-studio-crm.vercel.app/login"
+          href="https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv"
           target="_blank"
           rel="noopener"
-          class="rounded-md bg-gradient-to-r from-sky-500 to-indigo-600 px-2.5 py-0.5 text-[11px] font-semibold text-white shadow-sm"
+          class="hidden sm:inline-flex btn-whatsapp px-3.5 py-1.5 text-[11px]"
         >
-          Launch App →
+          Join Projects
+        </a>
+        <a
+          href="./launchpad.html"
+          class="btn-obsidian px-4 py-1.5 text-[11px]"
+        >
+          Apply →
         </a>
       </div>
     </header>
 
-    <!-- Hero Section -->
-    <main id="top" class="max-w-7xl mx-auto px-4 sm:px-6 pt-10 pb-20 space-y-12">
-      <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-        <div class="lg:col-span-6 space-y-5">
-          <div class="inline-flex items-center gap-2 rounded-full macos-glass px-3.5 py-1.5 text-xs font-semibold">
-            <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
-            <span class="text-amber-300">Aurelia Business Systems</span>
-            <span class="opacity-50">&middot;</span>
-            <span class="text-sky-300">Flagship Engine</span>
+    <main id="top" class="max-w-7xl mx-auto px-5 sm:px-8 pt-10 sm:pt-14 pb-20 space-y-20">
+      <!-- Hero Section -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <div class="lg:col-span-6 space-y-6">
+          <div class="pill-gold-light">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#B8932F]"></span>
+            <span>Stealth Launch · Cohort 01 Open</span>
           </div>
 
-          <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
-            OneDesk 360
-            <span class="block text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-indigo-400 to-amber-300 text-2xl sm:text-4xl mt-1">
-              Your Complete Business Solutions Engine
-            </span>
+          <h1 class="font-display text-5xl sm:text-6xl font-semibold leading-[1.03] tracking-tight">
+            Building Systems.
+            <span class="block italic text-[#9A7A22]">Launching Builders.</span>
+            Connecting High-Trust Networks.
           </h1>
 
-          <p class="text-sm sm:text-base opacity-80 leading-relaxed max-w-xl">
-            Built by <strong>Aurelia Business Systems</strong> to replace 6 disconnected tools. Run Sales CRM, WhatsApp &amp; Instagram automation, Digital/IT retainers, Live Events, Manpower Attendance &amp; Payroll, and GST/P&amp;L Accounting in one macOS-inspired workspace.
+          <p class="text-sm sm:text-base leading-relaxed max-w-xl opacity-75">
+            <strong>Aurelia Business Systems</strong> creates <strong>OneDesk 360</strong> for high-output teams and <strong>Aurelia Launchpad</strong> — a cohort-based launchpad where final-year students ship real demos to earn warm intros to founders, hiring leads &amp; VCs.
           </p>
 
           <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="./launchpad.html" class="btn-obsidian px-6 py-3 text-sm">
+              Apply for Cohort 01 →
+            </a>
             <a
-              href="#suites"
-              class="rounded-xl bg-gradient-to-r from-sky-500 via-indigo-600 to-violet-600 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-indigo-500/30 hover:opacity-95 transition"
+              href="https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv"
+              target="_blank"
+              rel="noopener"
+              class="btn-whatsapp px-6 py-3 text-sm"
             >
-              Explore All 6 Modules
+              Join WhatsApp Projects
             </a>
             <a
               href="https://3idiots-studio-crm.vercel.app/login"
               target="_blank"
               rel="noopener"
-              class="rounded-xl macos-glass px-5 py-3 text-sm font-semibold hover:border-sky-400/50 transition"
+              class="rounded-full macos-glass px-5 py-3 text-sm font-semibold hover:border-[#B8932F]/50 transition"
             >
-              Open Live Workspace →
+              Workspace Login
             </a>
           </div>
 
-          <div class="grid grid-cols-3 gap-3 pt-3">
-            <div class="macos-glass rounded-2xl p-3">
-              <div class="text-lg sm:text-xl font-bold text-sky-400">5 Suites</div>
-              <div class="text-[11px] opacity-70">Unified Business OS</div>
+          <div class="grid grid-cols-3 gap-3 pt-2">
+            <div class="macos-glass rounded-2xl p-3.5">
+              <div class="font-display text-2xl font-semibold text-[#9A7A22]">Cohort 01</div>
+              <div class="text-[11px] opacity-65">Final-Year Builders</div>
             </div>
-            <div class="macos-glass rounded-2xl p-3">
-              <div class="text-lg sm:text-xl font-bold text-amber-400">GST + P&amp;L</div>
-              <div class="text-[11px] opacity-70">1-Click CA GSTR-1</div>
+            <div class="macos-glass rounded-2xl p-3.5">
+              <div class="font-display text-2xl font-semibold">OneDesk 360</div>
+              <div class="text-[11px] opacity-65">6 Unified Suites</div>
             </div>
-            <div class="macos-glass rounded-2xl p-3">
-              <div class="text-lg sm:text-xl font-bold text-emerald-400">Meta Live</div>
-              <div class="text-[11px] opacity-70">WA, IG, FB &amp; YT</div>
+            <div class="macos-glass rounded-2xl p-3.5">
+              <div class="font-display text-2xl font-semibold text-[#9A7A22]">Demo Day</div>
+              <div class="text-[11px] opacity-65">Warm Founder Intros</div>
             </div>
           </div>
         </div>
 
-        <!-- macOS Window Hero Visual -->
+        <!-- Signature Frosted Obsidian Glass Banner Showcase -->
         <div class="lg:col-span-6">
-          <div class="macos-glass rounded-3xl overflow-hidden shadow-2xl anim-float">
-            <div class="h-10 px-4 border-b border-white/10 flex items-center justify-between bg-black/25">
+          <div class="obsidian-glass rounded-3xl overflow-hidden p-2.5">
+            <div class="h-9 px-3 flex items-center justify-between">
               <div class="traffic-lights">
                 <span class="traffic-dot dot-red"></span>
                 <span class="traffic-dot dot-yellow"></span>
                 <span class="traffic-dot dot-green"></span>
               </div>
-              <span class="text-[11px] opacity-75 font-medium">OneDesk 360 &mdash; Command Preview</span>
-              <span class="text-[10px] font-bold text-amber-300">LIVE</span>
+              <span class="text-[10px] uppercase tracking-[0.2em] text-zinc-400">
+                Aurelia Business Systems
+              </span>
+              <span class="text-[10px] font-semibold tracking-wider text-[#F5D076]">LIVE</span>
             </div>
-            <div class="p-4 space-y-3">
-              <img
-                src="./assets/aurelia-hero.jpg"
-                alt="OneDesk 360 macOS Dashboard Visual"
-                class="w-full h-60 sm:h-72 object-cover rounded-2xl border border-white/10"
-              />
-              <div id="live-pipeline-ticker" class="rounded-2xl bg-black/30 border border-white/10 p-3.5">
-                <div class="flex items-center justify-between gap-3">
-                  <div>
-                    <div class="text-[11px] text-sky-400 font-semibold uppercase tracking-wider">Enquiry</div>
-                    <div class="text-sm font-bold mt-0.5">Kovai Motors</div>
-                  </div>
-                  <div class="text-right">
-                    <div class="text-sm font-bold text-emerald-400">₹2,40,000</div>
-                    <span class="inline-block rounded-full bg-white/10 px-2 py-0.5 text-[10px] font-semibold">HOT</span>
-                  </div>
+            <img
+              src="./assets/aurelia-banner.jpg"
+              alt="Aurelia Business Systems — Building Systems. Launching Builders. Connecting High-Trust Networks."
+              class="w-full h-auto rounded-2xl border border-white/10"
+            />
+            <div id="live-pipeline-ticker" class="mt-2.5 rounded-2xl bg-white/[0.04] border border-white/10 p-3.5">
+              <div class="flex items-center justify-between gap-3">
+                <div>
+                  <div class="text-[11px] text-[#F5D076] font-semibold uppercase tracking-wider">Enquiry</div>
+                  <div class="text-sm font-bold text-white mt-0.5">Kovai Motors</div>
+                </div>
+                <div class="text-right">
+                  <div class="text-sm font-bold text-emerald-400">₹2,40,000</div>
+                  <span class="inline-block rounded-full border border-[#D4AF37]/30 bg-[#D4AF37]/10 px-2 py-0.5 text-[10px] font-semibold text-[#F5D076]">HOT</span>
                 </div>
               </div>
             </div>
@@ -151,19 +163,84 @@
         </div>
       </section>
 
-      <!-- Interactive macOS Tabbed Showcase for Every OneDesk 360 Module -->
-      <section id="suites" class="space-y-5">
+      <!-- Aurelia Launchpad (Stealth) Spotlight -->
+      <section id="launchpad" class="obsidian-glass relative overflow-hidden rounded-[2rem] p-8 sm:p-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-5 space-y-5">
+            <div class="pill-gold-dark">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#F5D076]"></span>
+              <span>Aurelia Launchpad · Stealth</span>
+            </div>
+            <h2 class="font-display text-4xl sm:text-5xl font-semibold leading-tight text-white">
+              Final-year students earn access by shipping.
+            </h2>
+            <p class="text-sm leading-relaxed text-zinc-300">
+              Skip cold DMs and noisy job boards. Build inside a focused final-year cohort, present live at Demo Day, and unlock direct, high-trust introductions to founders, hiring leads, mentors &amp; VCs.
+            </p>
+            <div class="flex flex-wrap gap-3 pt-2">
+              <a href="./launchpad.html" class="btn-gold px-6 py-3 text-sm">
+                Apply Now (Students) →
+              </a>
+              <a
+                href="https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv"
+                target="_blank"
+                rel="noopener"
+                class="btn-whatsapp px-6 py-3 text-sm"
+              >
+                Join Projects Channel
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-5">
+              <div class="font-mono text-xs font-semibold text-[#F5D076]">01</div>
+              <h3 class="font-display text-2xl font-semibold text-white mt-2">Join a Cohort</h3>
+              <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed">
+                Selected final-year builders grouped for high-output weekly shipping.
+              </p>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-5">
+              <div class="font-mono text-xs font-semibold text-[#F5D076]">02</div>
+              <h3 class="font-display text-2xl font-semibold text-white mt-2">Ship a Real Demo</h3>
+              <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed">
+                Build, iterate, and launch working proof of execution with measurable craft.
+              </p>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-5">
+              <div class="font-mono text-xs font-semibold text-[#F5D076]">03</div>
+              <h3 class="font-display text-2xl font-semibold text-white mt-2">Demo Day Showcase</h3>
+              <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed">
+                Present live to curated founders, executives, operators, and investors.
+              </p>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-5">
+              <div class="font-mono text-xs font-semibold text-[#F5D076]">04</div>
+              <h3 class="font-display text-2xl font-semibold text-white mt-2">Warm Intros</h3>
+              <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed">
+                Unlock trusted, high-signal introductions backed by real shipped work.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive OneDesk 360 Module Inspector -->
+      <section id="suites" class="space-y-6">
         <div class="text-center max-w-2xl mx-auto space-y-2">
-          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">
-            Inside <span class="text-sky-400">OneDesk 360</span>
+          <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#9A7A22]">
+            Flagship Operational Software
+          </p>
+          <h2 class="font-display text-4xl sm:text-5xl font-semibold tracking-tight">
+            Inside <span class="italic text-[#9A7A22]">OneDesk 360</span>
           </h2>
-          <p class="text-xs sm:text-sm opacity-75">
+          <p class="text-xs sm:text-sm opacity-70">
             Switch tabs below to inspect every module built for Aurelia Business Systems clients.
           </p>
         </div>
 
-        <!-- macOS Dock Tab Bar -->
-        <div class="macos-glass rounded-2xl p-2 flex items-center gap-1.5 overflow-x-auto" role="tablist">
+        <!-- Tab Bar -->
+        <div class="macos-glass rounded-full p-2 flex items-center gap-1.5 overflow-x-auto" role="tablist">
           <button type="button" class="dock-tab active" data-tab-target="overview" role="tab" aria-selected="true">
             <span>Overview</span>
           </button>
@@ -184,19 +261,19 @@
           </button>
         </div>
 
-        <!-- Tab Panels inside macOS Window -->
-        <div class="macos-glass rounded-3xl overflow-hidden">
-          <div class="h-10 px-4 border-b border-white/10 flex items-center justify-between bg-black/20">
+        <!-- Tab Panels inside Frosted Obsidian Window -->
+        <div class="obsidian-glass rounded-3xl overflow-hidden">
+          <div class="h-10 px-5 border-b border-white/10 flex items-center justify-between bg-black/30">
             <div class="traffic-lights">
               <span class="traffic-dot dot-red"></span>
               <span class="traffic-dot dot-yellow"></span>
               <span class="traffic-dot dot-green"></span>
             </div>
-            <span class="text-xs opacity-75 font-medium">Aurelia Business Systems &middot; Module Inspector</span>
-            <span class="text-[11px] text-sky-400 font-semibold">360 OS</span>
+            <span class="text-xs text-zinc-400 font-medium">Aurelia Business Systems &middot; Module Inspector</span>
+            <span class="text-[11px] text-[#F5D076] font-semibold">360 OS</span>
           </div>
 
-          <div class="p-5 sm:p-8">
+          <div class="p-6 sm:p-8 text-zinc-100">
             <!-- TAB 1: OVERVIEW -->
             <div class="tab-panel active space-y-6" data-tab-panel="overview">
               <img
@@ -205,17 +282,17 @@
                 class="w-full rounded-2xl border border-white/10 shadow-lg"
               />
               <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
-                <div class="rounded-2xl bg-white/5 border border-white/10 p-4 space-y-1.5">
-                  <div class="text-sky-400 font-bold text-sm">Founder-Grade Role Builder</div>
-                  <p class="opacity-75">Granular None / Read / Write permissions per module, branch isolation, and Founder-only delete controls.</p>
+                <div class="rounded-2xl bg-white/[0.04] border border-white/10 p-4 space-y-1.5">
+                  <div class="text-[#F5D076] font-semibold text-sm">Founder-Grade Role Builder</div>
+                  <p class="text-zinc-400">Granular None / Read / Write permissions per module, branch isolation, and Founder-only delete controls.</p>
                 </div>
-                <div class="rounded-2xl bg-white/5 border border-white/10 p-4 space-y-1.5">
-                  <div class="text-amber-300 font-bold text-sm">Multi-Branch Operations</div>
-                  <p class="opacity-75">Switch city hubs instantly, compare branch P&amp;L, and enforce clean staff access per location.</p>
+                <div class="rounded-2xl bg-white/[0.04] border border-white/10 p-4 space-y-1.5">
+                  <div class="text-[#F5D076] font-semibold text-sm">Multi-Branch Operations</div>
+                  <p class="text-zinc-400">Switch city hubs instantly, compare branch P&amp;L, and enforce clean staff access per location.</p>
                 </div>
-                <div class="rounded-2xl bg-white/5 border border-white/10 p-4 space-y-1.5">
-                  <div class="text-emerald-400 font-bold text-sm">Instant Client Proposals</div>
-                  <p class="opacity-75">Send shareable quote links—clients e-sign online and auto-generate a GST Tax Invoice.</p>
+                <div class="rounded-2xl bg-white/[0.04] border border-white/10 p-4 space-y-1.5">
+                  <div class="text-[#F5D076] font-semibold text-sm">Instant Client Proposals</div>
+                  <p class="text-zinc-400">Send shareable quote links—clients e-sign online and auto-generate a GST Tax Invoice.</p>
                 </div>
               </div>
             </div>
@@ -224,29 +301,29 @@
             <div class="tab-panel" data-tab-panel="sales">
               <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
                 <div class="lg:col-span-6 space-y-4">
-                  <span class="inline-block rounded-full bg-sky-500/20 text-sky-300 px-3 py-1 text-[11px] font-semibold">Sales CRM &amp; Pipeline</span>
-                  <h3 class="text-2xl font-bold">Every Lead, Follow-up &amp; Customer 360</h3>
-                  <ul class="space-y-2 text-xs sm:text-sm opacity-80">
+                  <span class="pill-gold-dark">Sales CRM &amp; Pipeline</span>
+                  <h3 class="font-display text-3xl font-semibold text-white">Every Lead, Follow-up &amp; Customer 360</h3>
+                  <ul class="space-y-2 text-xs sm:text-sm text-zinc-300">
                     <li>• <strong>Drag-and-Drop Pipeline</strong>: Enquiry → Pitch → Contracted → Live → Settled.</li>
                     <li>• <strong>B2B &amp; B2C Customer Directory</strong>: GSTIN, Instagram handle, WhatsApp deep-links, and 1-click inquiry conversion.</li>
                     <li>• <strong>Today &amp; Overdue Follow-ups</strong>: Never drop a hot lead with priority SLA reminders.</li>
                   </ul>
                 </div>
-                <div class="lg:col-span-6 rounded-2xl bg-black/35 border border-white/10 p-5 space-y-3">
+                <div class="lg:col-span-6 rounded-2xl bg-black/40 border border-white/10 p-5 space-y-3">
                   <div class="flex items-center justify-between text-xs font-semibold">
                     <span>Live Pipeline Velocity</span>
                     <span class="text-emerald-400">Auto-Syncing</span>
                   </div>
                   <div class="grid grid-cols-2 gap-3 text-xs">
                     <div class="rounded-xl bg-white/5 p-3 border border-white/10">
-                      <div class="opacity-65">Stage 1 · Enquiry</div>
+                      <div class="text-zinc-400">Stage 1 · Enquiry</div>
                       <div class="font-bold mt-1">18 Active Deals</div>
                       <div class="h-1.5 rounded-full bg-white/10 mt-2 overflow-hidden">
-                        <div class="h-full bg-sky-400 anim-progress"></div>
+                        <div class="h-full bg-[#D4AF37] anim-progress"></div>
                       </div>
                     </div>
                     <div class="rounded-xl bg-white/5 p-3 border border-white/10">
-                      <div class="opacity-65">Stage 3 · Contracted</div>
+                      <div class="text-zinc-400">Stage 3 · Contracted</div>
                       <div class="font-bold mt-1 text-emerald-400">₹28.4L Locked</div>
                       <div class="h-1.5 rounded-full bg-white/10 mt-2 overflow-hidden">
                         <div class="h-full bg-emerald-400 anim-progress"></div>
@@ -268,14 +345,14 @@
                   />
                 </div>
                 <div class="lg:col-span-6 space-y-4">
-                  <span class="inline-block rounded-full bg-emerald-500/20 text-emerald-300 px-3 py-1 text-[11px] font-semibold">Live Omnichannel Connectors</span>
-                  <h3 class="text-2xl font-bold">WhatsApp, Instagram, Facebook &amp; YouTube</h3>
-                  <ul class="space-y-2 text-xs sm:text-sm opacity-80">
+                  <span class="pill-gold-dark">Live Omnichannel Connectors</span>
+                  <h3 class="font-display text-3xl font-semibold text-white">WhatsApp, Instagram, Facebook &amp; YouTube</h3>
+                  <ul class="space-y-2 text-xs sm:text-sm text-zinc-300">
                     <li>• <strong>Unified Live Inbox</strong>: Reply to WhatsApp Cloud &amp; Instagram DMs inside one thread.</li>
                     <li>• <strong>IG Comment-to-DM &amp; Lead Ads</strong>: Trigger instant template replies and qualify leads automatically.</li>
                     <li>• <strong>24h Window Guardrails &amp; Drip Sequences</strong>: Compliant template dispatch with full execution logs.</li>
                   </ul>
-                  <div class="rounded-xl bg-emerald-500/15 border border-emerald-400/30 p-3 text-xs font-medium text-emerald-200">
+                  <div class="rounded-xl bg-[#D4AF37]/10 border border-[#D4AF37]/30 p-3 text-xs font-medium text-[#F5D076]">
                     Live Flow: <span id="live-automation-ticker">IG Comment 'PRICE' detected → Auto-DM sent in 1.2s</span>
                   </div>
                 </div>
@@ -286,24 +363,24 @@
             <div class="tab-panel" data-tab-panel="digital">
               <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
                 <div class="lg:col-span-6 space-y-4">
-                  <span class="inline-block rounded-full bg-violet-500/20 text-violet-300 px-3 py-1 text-[11px] font-semibold">Digital &amp; IT Suite</span>
-                  <h3 class="text-2xl font-bold">Recurring Retainers, AMC &amp; Support Tickets</h3>
-                  <ul class="space-y-2 text-xs sm:text-sm opacity-80">
+                  <span class="pill-gold-dark">Digital &amp; IT Suite</span>
+                  <h3 class="font-display text-3xl font-semibold text-white">Recurring Retainers, AMC &amp; Support Tickets</h3>
+                  <ul class="space-y-2 text-xs sm:text-sm text-zinc-300">
                     <li>• <strong>MRR &amp; Retainer Contracts</strong>: Track Meta/Google Ads, SEO, Website/App Dev, and Manpower AMCs.</li>
                     <li>• <strong>1-Click GST Invoice Generation</strong>: Turn any monthly or quarterly retainer into an official GST Tax Invoice and advance next billing date.</li>
                     <li>• <strong>SLA Support Desk</strong>: Auto-numbered tickets (<code>TKT-0001+</code>) with priority levels and resolution timestamps.</li>
                   </ul>
                 </div>
-                <div class="lg:col-span-6 rounded-2xl bg-black/35 border border-white/10 p-5 space-y-3 text-xs">
+                <div class="lg:col-span-6 rounded-2xl bg-black/40 border border-white/10 p-5 space-y-3 text-xs">
                   <div class="flex items-center justify-between">
                     <span class="font-bold">Meta Ads &amp; Web AMC Retainer</span>
                     <span class="rounded-full bg-emerald-500/20 text-emerald-300 px-2.5 py-0.5 font-semibold">ACTIVE</span>
                   </div>
-                  <div class="flex items-center justify-between opacity-80">
+                  <div class="flex items-center justify-between text-zinc-300">
                     <span>Monthly Fee: ₹40,000 + 18% GST</span>
-                    <span class="font-mono text-sky-300">Next: 01 Jan</span>
+                    <span class="font-mono text-[#F5D076]">Next: 01 Jan</span>
                   </div>
-                  <div class="rounded-xl bg-indigo-500/20 border border-indigo-400/30 p-3 flex items-center justify-between">
+                  <div class="rounded-xl bg-[#D4AF37]/10 border border-[#D4AF37]/30 p-3 flex items-center justify-between">
                     <span>1-Click Bill → <strong>3IS/26-27/0001 (₹47,200)</strong></span>
                     <span class="text-emerald-300 font-bold">PDF Ready</span>
                   </div>
@@ -315,23 +392,23 @@
             <div class="tab-panel" data-tab-panel="events">
               <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
                 <div class="lg:col-span-6 space-y-4">
-                  <span class="inline-block rounded-full bg-amber-500/20 text-amber-300 px-3 py-1 text-[11px] font-semibold">Events, Creators &amp; Vendors</span>
-                  <h3 class="text-2xl font-bold">126+ Creator Roster, Run-of-Show &amp; Vendor POs</h3>
-                  <ul class="space-y-2 text-xs sm:text-sm opacity-80">
+                  <span class="pill-gold-dark">Events, Creators &amp; Vendors</span>
+                  <h3 class="font-display text-3xl font-semibold text-white">126+ Creator Roster, Run-of-Show &amp; Vendor POs</h3>
+                  <ul class="space-y-2 text-xs sm:text-sm text-zinc-300">
                     <li>• <strong>Influencer Roster &amp; Excel Import</strong>: Filter by city, niche, Nano-to-Celeb tier, and Reels/YT rate cards.</li>
                     <li>• <strong>Event Production Hub</strong>: Manage venues, guest RSVPs, checklists, and Run-of-Show timelines.</li>
                     <li>• <strong>Vendor Purchase Orders</strong>: Issue multi-line POs (<code>PO/26-27/0001</code>) and download formatted PO PDFs.</li>
                   </ul>
                 </div>
-                <div class="lg:col-span-6 rounded-2xl bg-black/35 border border-white/10 p-5 space-y-3 text-xs">
+                <div class="lg:col-span-6 rounded-2xl bg-black/40 border border-white/10 p-5 space-y-3 text-xs">
                   <div class="flex items-center justify-between">
                     <span class="font-bold">Creator &amp; Vendor Command</span>
-                    <span class="text-amber-300 font-semibold">126+ Creators</span>
+                    <span class="text-[#F5D076] font-semibold">126+ Creators</span>
                   </div>
                   <div class="space-y-2">
                     <div class="flex justify-between rounded-xl bg-white/5 p-2.5">
                       <span>Venue &amp; LED Wall PO</span>
-                      <span class="font-mono text-sky-300">PO/26-27/0001 · BILLED</span>
+                      <span class="font-mono text-[#F5D076]">PO/26-27/0001 · BILLED</span>
                     </div>
                     <div class="flex justify-between rounded-xl bg-white/5 p-2.5">
                       <span>Creator TDS Payout Voucher</span>
@@ -351,7 +428,7 @@
                     alt="OneDesk 360 GST Finance, P&L and Biometric Attendance"
                     class="w-full h-64 object-cover rounded-2xl border border-white/10 shadow-lg"
                   />
-                  <div class="absolute bottom-3 left-3 flex items-center gap-2 rounded-full bg-black/70 backdrop-blur-md px-3 py-1.5 text-[11px] border border-white/15">
+                  <div class="absolute bottom-3 left-3 flex items-center gap-2 rounded-full bg-black/75 backdrop-blur-md px-3 py-1.5 text-[11px] border border-[#D4AF37]/30">
                     <span class="relative flex h-2.5 w-2.5">
                       <span class="anim-pulse-ring absolute inline-flex h-full w-full rounded-full bg-emerald-400"></span>
                       <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400"></span>
@@ -360,9 +437,9 @@
                   </div>
                 </div>
                 <div class="lg:col-span-6 space-y-4">
-                  <span class="inline-block rounded-full bg-cyan-500/20 text-cyan-300 px-3 py-1 text-[11px] font-semibold">Manpower, Finance ERP &amp; Assets</span>
-                  <h3 class="text-2xl font-bold">Attendance, Payroll PDFs, True P&amp;L &amp; Assets</h3>
-                  <ul class="space-y-2 text-xs sm:text-sm opacity-80">
+                  <span class="pill-gold-dark">Manpower, Finance ERP &amp; Assets</span>
+                  <h3 class="font-display text-3xl font-semibold text-white">Attendance, Payroll PDFs, True P&amp;L &amp; Assets</h3>
+                  <ul class="space-y-2 text-xs sm:text-sm text-zinc-300">
                     <li>• <strong>Hybrid Manpower Ops</strong>: Supervisor grid + worker self check-in link (<code>/checkin/[token]</code>) + PF/ESI monthly Payslip PDFs.</li>
                     <li>• <strong>True P&amp;L &amp; GSTR-1 CA Excel</strong>: Revenue minus Payroll, Payouts, POs, and Expenses with Input ITC and 4-sheet <code>.xlsx</code> export.</li>
                     <li>• <strong>Assets &amp; Equipment Register</strong>: Track Cameras, Washers, Guard Gear &amp; IT Laptops with 1-click Issue/Return.</li>
@@ -374,32 +451,89 @@
         </div>
       </section>
 
-      <!-- Footer / Contact CTA -->
+      <!-- Collaborate With Us (4 Audiences) -->
+      <section id="collaborate" class="space-y-8">
+        <div class="text-center max-w-2xl mx-auto">
+          <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#9A7A22]">
+            Collaborate With Us
+          </p>
+          <h2 class="font-display text-4xl sm:text-5xl font-semibold tracking-tight mt-2">
+            Built for all four sides of the room.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="macos-glass rounded-3xl p-6 flex flex-col justify-between">
+            <div>
+              <h3 class="font-display text-2xl font-semibold">Final-Year Students</h3>
+              <p class="text-xs opacity-70 mt-2 leading-relaxed">Join the projects channel &amp; submit your Cohort 01 application form.</p>
+            </div>
+            <a href="./launchpad.html" class="mt-6 text-xs font-semibold uppercase tracking-[0.14em] text-[#9A7A22] hover:opacity-80">
+              Apply Form →
+            </a>
+          </div>
+          <div class="macos-glass rounded-3xl p-6 flex flex-col justify-between">
+            <div>
+              <h3 class="font-display text-2xl font-semibold">Founders &amp; Operators</h3>
+              <p class="text-xs opacity-70 mt-2 leading-relaxed">Scout high-output final-year builders directly from curated Demo Days.</p>
+            </div>
+            <a href="https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv" target="_blank" rel="noopener" class="mt-6 text-xs font-semibold uppercase tracking-[0.14em] text-[#9A7A22] hover:opacity-80">
+              Join Projects →
+            </a>
+          </div>
+          <div class="macos-glass rounded-3xl p-6 flex flex-col justify-between">
+            <div>
+              <h3 class="font-display text-2xl font-semibold">Mentors &amp; Investors</h3>
+              <p class="text-xs opacity-70 mt-2 leading-relaxed">Advise cohorts, review shipped demos, and connect early with builders.</p>
+            </div>
+            <a href="https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv" target="_blank" rel="noopener" class="mt-6 text-xs font-semibold uppercase tracking-[0.14em] text-[#9A7A22] hover:opacity-80">
+              Connect on WhatsApp →
+            </a>
+          </div>
+          <div class="macos-glass rounded-3xl p-6 flex flex-col justify-between">
+            <div>
+              <h3 class="font-display text-2xl font-semibold">Universities &amp; Campuses</h3>
+              <p class="text-xs opacity-70 mt-2 leading-relaxed">Nominate top final-year builders and co-host high-signal launch tracks.</p>
+            </div>
+            <a href="https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv" target="_blank" rel="noopener" class="mt-6 text-xs font-semibold uppercase tracking-[0.14em] text-[#9A7A22] hover:opacity-80">
+              Partner With Us →
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Editorial Footer -->
       <footer id="contact" class="macos-glass rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
         <div class="flex items-center gap-3.5">
           <img src="./assets/onedesk-logo.svg" alt="OneDesk 360" class="w-11 h-11 rounded-2xl shadow-md" />
           <div>
-            <div class="text-base font-bold">Aurelia Business Systems</div>
-            <div class="text-xs opacity-75">
-              Creators of <strong>OneDesk 360</strong> &mdash; Your Complete Business Solutions Engine
+            <div class="font-display text-2xl font-semibold tracking-wide">Aurelia Business Systems</div>
+            <div class="text-xs opacity-70">
+              OneDesk 360 &middot; Aurelia Launchpad &mdash; Building Systems &amp; Launching Builders.
             </div>
           </div>
         </div>
 
         <div class="flex flex-wrap items-center gap-3 text-xs">
           <a
-            href="mailto:itamilselvannts@gmail.com"
-            class="rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 font-semibold hover:bg-white/10 transition"
-          >
-            Contact: itamilselvannts@gmail.com
-          </a>
-          <a
-            href="https://3idiots-studio-crm.vercel.app/login"
+            href="https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv"
             target="_blank"
             rel="noopener"
-            class="rounded-xl bg-gradient-to-r from-sky-500 to-indigo-600 px-4 py-2.5 font-semibold text-white shadow-md"
+            class="btn-whatsapp px-4 py-2.5"
           >
-            Sign In to OneDesk 360 →
+            Join WhatsApp Channel
+          </a>
+          <a
+            href="./launchpad.html"
+            class="btn-obsidian px-4 py-2.5"
+          >
+            Apply Form →
+          </a>
+          <a
+            href="mailto:itamilselvannts@gmail.com"
+            class="rounded-full border border-[#B8932F]/35 px-4 py-2.5 font-semibold hover:bg-black/5 transition"
+          >
+            itamilselvannts@gmail.com
           </a>
         </div>
       </footer>
