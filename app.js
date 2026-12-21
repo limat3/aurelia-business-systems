@@ -14,12 +14,12 @@
   updateClock();
   setInterval(updateClock, 15000);
 
-  // Navy Dark / Slate Light Toggle
+  // Twilight Dark / Warm Daylight Glass Toggle
   const themeBtn = document.getElementById("toggle-theme");
   if (themeBtn) {
     themeBtn.addEventListener("click", () => {
       const isLight = document.documentElement.classList.toggle("light-slate");
-      themeBtn.textContent = isLight ? "Navy Dark" : "Slate Light";
+      themeBtn.textContent = isLight ? "Twilight" : "Daylight";
     });
   }
 

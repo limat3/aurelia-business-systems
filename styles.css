@@ -1,33 +1,31 @@
 :root {
-  --bg: #0a0f1c;
-  --bg-surface: #0f172a;
-  --bg-surface-2: #131d33;
-  --bg-elevated: rgba(15, 23, 42, 0.88);
-  --border: rgba(148, 163, 184, 0.16);
-  --border-strong: rgba(56, 189, 248, 0.34);
-  --border-gold: rgba(229, 185, 92, 0.38);
-  --text: #f1f5f9;
-  --text-muted: #94a3b8;
-  --cyan: #38bdf8;
-  --cyan-deep: #0284c7;
-  --gold: #e5b95c;
-  --gold-deep: #b88a2e;
-  --emerald: #34d399;
+  --bg: #161026;
+  --bg-surface: rgba(24, 18, 42, 0.62);
+  --bg-elevated: rgba(22, 16, 38, 0.56);
+  --border: rgba(255, 255, 255, 0.14);
+  --border-strong: rgba(56, 189, 248, 0.42);
+  --border-gold: rgba(255, 190, 92, 0.44);
+  --text: #faf8ff;
+  --text-muted: rgba(240, 236, 255, 0.72);
+  --cyan: #5eead4;
+  --sky: #38bdf8;
+  --amber: #ffbe5c;
+  --coral: #ff7a59;
+  --gold: #ffd166;
   --whatsapp: #25d366;
   --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
 html.light-slate {
-  --bg: #f4f7fb;
-  --bg-surface: #ffffff;
-  --bg-surface-2: #eaf0f8;
-  --bg-elevated: rgba(255, 255, 255, 0.92);
-  --border: rgba(15, 23, 42, 0.12);
-  --border-strong: rgba(2, 132, 199, 0.36);
-  --border-gold: rgba(184, 138, 46, 0.4);
-  --text: #0f172a;
-  --text-muted: #475569;
+  --bg: #faf6f2;
+  --bg-surface: rgba(255, 255, 255, 0.68);
+  --bg-elevated: rgba(255, 255, 255, 0.66);
+  --border: rgba(30, 20, 50, 0.11);
+  --border-strong: rgba(14, 165, 233, 0.38);
+  --border-gold: rgba(234, 88, 12, 0.35);
+  --text: #1c1528;
+  --text-muted: rgba(28, 21, 40, 0.7);
 }
 
 * {
@@ -45,12 +43,7 @@ body {
   background-color: var(--bg);
   color: var(--text);
   overflow-x: hidden;
-  transition: background-color 0.25s ease, color 0.25s ease;
-}
-
-body.blackhole-active,
-body.blackhole-active * {
-  cursor: none !important;
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .font-display {
@@ -61,28 +54,30 @@ body.blackhole-active * {
   font-family: var(--font-mono);
 }
 
-/* Clean Smooth Atmospheric Background (No harsh gridlines) */
+/* Warm & Cool Ubuntu × macOS Sunset/Twilight Gradient Wallpaper */
 .institutional-bg {
   position: fixed;
   inset: 0;
   z-index: -2;
-  background-color: #060911;
+  background-color: #161026;
   background-image:
-    radial-gradient(ellipse 80% 55% at 15% -5%, rgba(56, 189, 248, 0.16), transparent 60%),
-    radial-gradient(ellipse 65% 50% at 90% 12%, rgba(229, 185, 92, 0.12), transparent 58%),
-    radial-gradient(ellipse 70% 55% at 50% 105%, rgba(14, 165, 233, 0.1), transparent 62%),
-    linear-gradient(180deg, #070b14 0%, #0a1020 50%, #060911 100%);
+    radial-gradient(ellipse 75% 58% at 12% 8%, rgba(255, 122, 89, 0.36), transparent 60%),
+    radial-gradient(ellipse 68% 55% at 88% 14%, rgba(56, 189, 248, 0.32), transparent 58%),
+    radial-gradient(ellipse 65% 58% at 52% 96%, rgba(255, 190, 92, 0.22), transparent 62%),
+    radial-gradient(ellipse 70% 60% at 32% 52%, rgba(124, 58, 237, 0.28), transparent 64%),
+    linear-gradient(135deg, #2d1239 0%, #1a1536 48%, #0f2544 100%);
 }
 
 html.light-slate .institutional-bg {
-  background-color: #f3f6fb;
+  background-color: #faf6f2;
   background-image:
-    radial-gradient(ellipse 75% 50% at 15% 0%, rgba(56, 189, 248, 0.14), transparent 60%),
-    radial-gradient(ellipse 65% 50% at 88% 10%, rgba(229, 185, 92, 0.14), transparent 58%),
-    linear-gradient(180deg, #f8fafd 0%, #eef3fa 100%);
+    radial-gradient(ellipse 75% 55% at 10% 8%, rgba(255, 179, 128, 0.45), transparent 60%),
+    radial-gradient(ellipse 70% 55% at 90% 10%, rgba(125, 211, 252, 0.42), transparent 58%),
+    radial-gradient(ellipse 65% 55% at 50% 95%, rgba(196, 181, 253, 0.38), transparent 62%),
+    linear-gradient(135deg, #fff4eb 0%, #f5f2fc 50%, #ebf6ff 100%);
 }
 
-/* Blackhole Canvas */
+/* Sparkle Canvas */
 #blackhole-canvas {
   position: fixed;
   inset: 0;
@@ -92,27 +87,27 @@ html.light-slate .institutional-bg {
   z-index: 9999;
 }
 
-/* Institutional Surface Cards */
+/* macOS Frosted Glass Cards */
 .inst-card {
   background: var(--bg-elevated);
   border: 1px solid var(--border);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-  box-shadow: 0 18px 48px -20px rgba(2, 6, 23, 0.55);
+  backdrop-filter: blur(26px) saturate(165%);
+  -webkit-backdrop-filter: blur(26px) saturate(165%);
+  box-shadow: 0 22px 54px -22px rgba(10, 6, 22, 0.52);
 }
 
 html.light-slate .inst-card {
-  box-shadow: 0 14px 36px -18px rgba(15, 23, 42, 0.14);
+  box-shadow: 0 18px 44px -20px rgba(45, 18, 57, 0.14);
 }
 
 .inst-card-cyan {
   border-color: var(--border-strong);
-  box-shadow: 0 20px 56px -22px rgba(56, 189, 248, 0.2);
+  box-shadow: 0 22px 58px -22px rgba(56, 189, 248, 0.25);
 }
 
 .inst-card-gold {
   border-color: var(--border-gold);
-  box-shadow: 0 20px 56px -22px rgba(229, 185, 92, 0.2);
+  box-shadow: 0 22px 58px -22px rgba(255, 150, 88, 0.26);
 }
 
 /* Top Navigation Bar */
@@ -120,69 +115,70 @@ html.light-slate .inst-card {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(10, 15, 28, 0.86);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  background: rgba(24, 15, 42, 0.58);
+  backdrop-filter: blur(24px) saturate(170%);
+  -webkit-backdrop-filter: blur(24px) saturate(170%);
   border-bottom: 1px solid var(--border);
 }
 
 html.light-slate .inst-header {
-  background: rgba(244, 247, 251, 0.88);
+  background: rgba(255, 250, 246, 0.72);
 }
 
-/* Badges / Eyebrows */
+/* Badges */
 .badge-cyan {
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  border-radius: 6px;
-  border: 1px solid rgba(56, 189, 248, 0.35);
-  background: rgba(56, 189, 248, 0.1);
-  color: #38bdf8;
+  border-radius: 999px;
+  border: 1px solid rgba(56, 189, 248, 0.42);
+  background: rgba(56, 189, 248, 0.14);
+  color: #7dd3fc;
   font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  padding: 5px 10px;
+  padding: 5px 12px;
 }
 
 .badge-gold {
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  border-radius: 6px;
-  border: 1px solid rgba(229, 185, 92, 0.38);
-  background: rgba(229, 185, 92, 0.1);
-  color: #e5b95c;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 190, 92, 0.48);
+  background: rgba(255, 122, 89, 0.16);
+  color: #ffd166;
   font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  padding: 5px 10px;
+  padding: 5px 12px;
 }
 
 html.light-slate .badge-cyan {
   color: #0369a1;
-  background: rgba(2, 132, 199, 0.08);
+  background: rgba(14, 165, 233, 0.12);
 }
 
 html.light-slate .badge-gold {
-  color: #92670f;
-  background: rgba(229, 185, 92, 0.14);
+  color: #b45309;
+  background: rgba(255, 122, 89, 0.14);
 }
 
-/* Institutional Buttons */
+/* Buttons */
 .btn-cyan {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
-  background: #38bdf8;
-  color: #061325;
-  font-weight: 600;
-  border-radius: 8px;
+  background: linear-gradient(135deg, #38bdf8, #818cf8);
+  color: #071326;
+  font-weight: 700;
+  border-radius: 999px;
+  box-shadow: 0 10px 26px -8px rgba(56, 189, 248, 0.5);
   transition: transform 0.16s ease, filter 0.16s ease;
 }
 
@@ -196,10 +192,11 @@ html.light-slate .badge-gold {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  background: #e5b95c;
-  color: #141008;
-  font-weight: 600;
-  border-radius: 8px;
+  background: linear-gradient(135deg, #ff7a59, #ffbe5c);
+  color: #1f0e14;
+  font-weight: 700;
+  border-radius: 999px;
+  box-shadow: 0 10px 26px -8px rgba(255, 122, 89, 0.52);
   transition: transform 0.16s ease, filter 0.16s ease;
 }
 
@@ -215,8 +212,9 @@ html.light-slate .badge-gold {
   gap: 8px;
   background: #25d366;
   color: #042812;
-  font-weight: 600;
-  border-radius: 8px;
+  font-weight: 700;
+  border-radius: 999px;
+  box-shadow: 0 10px 24px -10px rgba(37, 211, 102, 0.5);
   transition: transform 0.16s ease, filter 0.16s ease;
 }
 
@@ -231,16 +229,16 @@ html.light-slate .badge-gold {
   justify-content: center;
   gap: 8px;
   border: 1px solid var(--border);
-  background: transparent;
+  background: rgba(255, 255, 255, 0.06);
   color: var(--text);
   font-weight: 600;
-  border-radius: 8px;
+  border-radius: 999px;
   transition: border-color 0.16s ease, background-color 0.16s ease;
 }
 
 .btn-outline:hover {
-  border-color: var(--cyan);
-  background: rgba(56, 189, 248, 0.08);
+  border-color: var(--sky);
+  background: rgba(56, 189, 248, 0.14);
 }
 
 /* Module Tabs */
@@ -248,8 +246,8 @@ html.light-slate .badge-gold {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 9px 15px;
-  border-radius: 8px;
+  padding: 9px 16px;
+  border-radius: 999px;
   font-size: 12px;
   font-weight: 600;
   color: var(--text-muted);
@@ -261,13 +259,13 @@ html.light-slate .badge-gold {
 
 .dock-tab:hover {
   color: var(--text);
-  background: rgba(56, 189, 248, 0.08);
+  background: rgba(255, 255, 255, 0.1);
 }
 
 .dock-tab.active {
-  color: #061325;
-  background: #38bdf8;
-  border-color: rgba(56, 189, 248, 0.6);
+  color: #0b1020;
+  background: linear-gradient(135deg, #ffd166, #38bdf8);
+  border-color: rgba(255, 255, 255, 0.4);
 }
 
 .tab-panel {
@@ -297,28 +295,28 @@ html.light-slate .badge-gold {
 /* Form Inputs */
 .inst-input {
   width: 100%;
-  border-radius: 8px;
+  border-radius: 12px;
   border: 1px solid var(--border);
-  background: #0a0f1c;
+  background: rgba(16, 12, 30, 0.65);
   padding: 11px 14px;
   font-size: 14px;
-  color: #f1f5f9;
+  color: #faf8ff;
   outline: none;
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 html.light-slate .inst-input {
-  background: #f8fafc;
-  color: #0f172a;
+  background: rgba(255, 255, 255, 0.85);
+  color: #1c1528;
 }
 
 .inst-input::placeholder {
-  color: #64748b;
+  color: rgba(200, 194, 220, 0.52);
 }
 
 .inst-input:focus {
-  border-color: #38bdf8;
-  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.16);
+  border-color: #ffbe5c;
+  box-shadow: 0 0 0 3px rgba(255, 190, 92, 0.22);
 }
 
 .inst-label {
