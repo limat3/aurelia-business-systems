@@ -289,12 +289,20 @@
             "<div class='font-mono-label text-[11px] uppercase tracking-wider text-[#FF9E44] mb-1'>Google Meet Demo Summary</div>" +
             "<div class='whitespace-pre-line opacity-85'>" + summaryText.replace(/</g, "&lt;") + "</div>";
 
+          const videoUrl = "https://limat3.github.io/aurelia-business-systems/assets/dealership-crm-promo.mp4";
+          const interactiveUrl = "https://limat3.github.io/aurelia-business-systems/#dealership";
+          const inviteDetails =
+            summaryText +
+            "\n\nWatch the 22s Car Dealership CRM Demo Video:\n" + videoUrl +
+            "\n\nInteractive Preview:\n" + interactiveUrl +
+            "\n\nBooked via Aurelia Business Solutions.";
+
           const dates = toGoogleUtcStamp(data.demoDate, data.demoSlot);
           const gcalUrl =
             "https://calendar.google.com/calendar/render?action=TEMPLATE" +
             "&text=" + encodeURIComponent("OneDesk 360 Car Dealership Demo — " + data.dealershipName) +
             "&dates=" + encodeURIComponent(dates) +
-            "&details=" + encodeURIComponent(summaryText + "\n\nBooked via Aurelia Business Solutions.") +
+            "&details=" + encodeURIComponent(inviteDetails) +
             "&add=" + encodeURIComponent(HOST_EMAIL + "," + data.email);
 
           document.getElementById("gcal-template-link").href = gcalUrl;
@@ -302,7 +310,7 @@
           const mailtoUrl =
             "mailto:" + HOST_EMAIL +
             "?subject=" + encodeURIComponent("Dealership Demo — " + data.dealershipName + " (" + data.demoDate + " " + data.demoSlot + " IST)") +
-            "&body=" + encodeURIComponent(summaryText + "\n\nPlease confirm the Google Meet invite.");
+            "&body=" + encodeURIComponent(inviteDetails + "\n\nPlease confirm the Google Meet invite.");
           document.getElementById("mailto-confirm-link").href = mailtoUrl;
 
           if (GOOGLE_CALENDAR_BOOKING_URL) {
