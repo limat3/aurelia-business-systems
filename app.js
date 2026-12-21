@@ -62,4 +62,17 @@
       autoEl.textContent = autoSteps[aIdx];
     }, 2400);
   }
+
+  // Interactive Snap-Cut Video Chapter Jump Controls
+  const promoVideo = document.getElementById("dealership-promo-video");
+  if (promoVideo) {
+    const seekBtns = document.querySelectorAll("[data-seek]");
+    seekBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const sec = parseFloat(btn.getAttribute("data-seek") || "0");
+        promoVideo.currentTime = sec;
+        promoVideo.play().catch(() => {});
+      });
+    });
+  }
 })();

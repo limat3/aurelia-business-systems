@@ -227,6 +227,39 @@
           </div>
         </div>
 
+        <!-- Interactive Snap-Cut Promo Video (with Corporate Music) -->
+        <div class="rounded-2xl border border-[#38BDF8]/30 bg-black/35 p-3 sm:p-4 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2 px-1">
+            <div class="flex items-center gap-2">
+              <span class="badge-gold">Interactive Video · 22s Snap-Cut</span>
+              <span class="text-xs opacity-70 hidden sm:inline">Click any chapter below to jump</span>
+            </div>
+            <a href="./assets/dealership-crm-promo.mp4" download="Aurelia-Dealership-CRM-Promo.mp4" class="text-xs font-mono-label text-[#7DD3FC] hover:underline">
+              Download MP4 ↓
+            </a>
+          </div>
+          <video
+            id="dealership-promo-video"
+            controls
+            playsinline
+            preload="metadata"
+            poster="./assets/dealership-crm-preview.jpg?v=2"
+            class="w-full h-auto rounded-xl border border-white/10 block bg-[#1D0518]"
+          >
+            <source src="./assets/dealership-crm-promo.mp4" type="video/mp4" />
+          </video>
+          <div class="flex flex-wrap gap-2 pt-1">
+            <button type="button" data-seek="0" class="rounded-full border border-white/15 bg-white/[0.06] hover:border-[#F97316] px-3 py-1.5 text-[11px] font-mono-label transition">01 · Intro</button>
+            <button type="button" data-seek="2.5" class="rounded-full border border-white/15 bg-white/[0.06] hover:border-[#F97316] px-3 py-1.5 text-[11px] font-mono-label transition">02 · Hook</button>
+            <button type="button" data-seek="5" class="rounded-full border border-white/15 bg-white/[0.06] hover:border-[#38BDF8] px-3 py-1.5 text-[11px] font-mono-label transition">03 · Showroom OS</button>
+            <button type="button" data-seek="7.5" class="rounded-full border border-white/15 bg-white/[0.06] hover:border-[#F97316] px-3 py-1.5 text-[11px] font-mono-label transition">04 · Leads</button>
+            <button type="button" data-seek="10" class="rounded-full border border-white/15 bg-white/[0.06] hover:border-[#38BDF8] px-3 py-1.5 text-[11px] font-mono-label transition">05 · Test Drives</button>
+            <button type="button" data-seek="12.5" class="rounded-full border border-white/15 bg-white/[0.06] hover:border-[#D946EF] px-3 py-1.5 text-[11px] font-mono-label transition">06 · Service</button>
+            <button type="button" data-seek="15" class="rounded-full border border-white/15 bg-white/[0.06] hover:border-[#38BDF8] px-3 py-1.5 text-[11px] font-mono-label transition">07 · Stack</button>
+            <button type="button" data-seek="18" class="rounded-full border border-white/15 bg-white/[0.06] hover:border-[#F97316] px-3 py-1.5 text-[11px] font-mono-label transition">08 · Book Demo</button>
+          </div>
+        </div>
+
         <!-- Product Showcase Visual (White-label Car Dealership CRM) -->
         <div class="rounded-2xl border border-slate-500/20 bg-black/30 p-2 sm:p-3 overflow-hidden">
           <img
