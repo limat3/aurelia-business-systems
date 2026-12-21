@@ -1,19 +1,4 @@
 (function () {
-  // Live IST Clock in Header
-  const clockEl = document.getElementById("ist-clock");
-  function updateClock() {
-    if (!clockEl) return;
-    const now = new Date();
-    clockEl.textContent = now.toLocaleString("en-IN", {
-      weekday: "short",
-      hour: "numeric",
-      minute: "2-digit",
-      timeZone: "Asia/Kolkata",
-    });
-  }
-  updateClock();
-  setInterval(updateClock, 15000);
-
   // Twilight Dark / Warm Daylight Glass Toggle
   const themeBtn = document.getElementById("toggle-theme");
   if (themeBtn) {
@@ -23,51 +8,29 @@
     });
   }
 
-  // Interactive OneDesk 360 Module Tabs
-  const tabs = document.querySelectorAll("[data-tab-target]");
-  const panels = document.querySelectorAll("[data-tab-panel]");
-
-  function activateTab(targetKey) {
-    tabs.forEach((btn) => {
-      const active = btn.getAttribute("data-tab-target") === targetKey;
-      btn.classList.toggle("active", active);
-      btn.setAttribute("aria-selected", active ? "true" : "false");
-    });
-
-    panels.forEach((panel) => {
-      const active = panel.getAttribute("data-tab-panel") === targetKey;
-      panel.classList.toggle("active", active);
-    });
-  }
-
-  tabs.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const key = btn.getAttribute("data-tab-target");
-      if (key) activateTab(key);
-    });
-  });
-
-  // Live Automation Flow Ticker
-  const autoSteps = [
-    "IG Comment 'PRICE' detected → Auto-DM sent in 1.2s",
-    "WhatsApp Lead captured → Qualified via 24h Drip Bot",
-    "Student Demo Submitted → Routed to Industry & VC Review",
-    "Proposal Share Link signed → GST Tax Invoice issued",
-  ];
-  let aIdx = 0;
-  const autoEl = document.getElementById("live-automation-ticker");
-  if (autoEl) {
-    setInterval(() => {
-      aIdx = (aIdx + 1) % autoSteps.length;
-      autoEl.textContent = autoSteps[aIdx];
-    }, 2400);
+  // Smooth Scroll Reveal
+  const reveals = document.querySelectorAll(".reveal");
+  if (reveals.length && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08, rootMargin: "0px 0px -32px 0px" }
+    );
+    reveals.forEach((el) => io.observe(el));
+  } else {
+    reveals.forEach((el) => el.classList.add("is-visible"));
   }
 
   // Interactive Snap-Cut Video Chapter Jump Controls
   const promoVideo = document.getElementById("dealership-promo-video");
   if (promoVideo) {
-    const seekBtns = document.querySelectorAll("[data-seek]");
-    seekBtns.forEach((btn) => {
+    document.querySelectorAll("[data-seek]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const sec = parseFloat(btn.getAttribute("data-seek") || "0");
         promoVideo.currentTime = sec;

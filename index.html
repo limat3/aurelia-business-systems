@@ -6,13 +6,13 @@
     <title>Aurelia Business Solutions — Co-creating the future, powered by trust.</title>
     <meta
       name="description"
-      content="Aurelia Business Solutions operates Two Engines in One Ecosystem: OneDesk 360 Business Solutions Platform & Car Dealership Suite, and Aurelia Launchpad connecting final-year students with Industries and Venture Capitalists."
+      content="Aurelia Business Solutions — Car Dealership CRM (OneDesk 360) and Aurelia Launchpad connecting final-year students with industries & venture capitalists."
     />
     <link rel="icon" type="image/png" href="./assets/aurelia-logo.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
     <script src="https://cdn.tailwindcss.com"></script>
@@ -22,48 +22,33 @@
     <div class="institutional-bg"></div>
     <canvas id="blackhole-canvas" aria-hidden="true"></canvas>
 
-    <!-- Institutional Top Header -->
+    <!-- Minimal Header -->
     <header class="inst-header">
-      <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
         <a href="#top" class="flex items-center gap-3">
-          <img src="./assets/aurelia-logo.png" alt="Aurelia Business Solutions" class="w-9 h-9 object-contain logo-badge" />
+          <img src="./assets/aurelia-logo.png" alt="Aurelia Business Solutions" class="w-8 h-8 object-contain logo-badge" />
           <div class="leading-tight">
-            <div class="font-display text-sm sm:text-base font-bold tracking-wide text-[#FF9E44]">Aurelia</div>
-            <div class="font-mono-label text-[10px] tracking-[0.14em] text-white/85 uppercase">Business Solutions</div>
+            <div class="font-display text-sm font-bold tracking-wide text-[#FF9E44]">Aurelia</div>
+            <div class="font-mono-label text-[9px] tracking-[0.14em] text-white/80 uppercase">Business Solutions</div>
           </div>
         </a>
 
-        <nav class="hidden lg:flex items-center gap-6 text-xs font-medium text-slate-400">
-          <a href="#engines" class="hover:text-[#38BDF8] transition">Two Engines</a>
-          <a href="#dealership" class="hover:text-[#38BDF8] transition">Car Dealership CRM</a>
-          <a href="#ecosystem" class="hover:text-[#38BDF8] transition">Industries &amp; VCs</a>
-          <a href="#suites" class="hover:text-[#38BDF8] transition">OneDesk 360</a>
-          <a href="#launchpad" class="hover:text-[#E5B95C] transition">Launchpad</a>
+        <nav class="hidden md:flex items-center gap-7 text-xs font-medium text-white/75">
+          <a href="#dealership" class="hover:text-[#7DD3FC] transition">Dealership CRM</a>
+          <a href="#launchpad" class="hover:text-[#FFB36B] transition">Launchpad</a>
+          <a href="#founder" class="hover:text-white transition">Founder</a>
         </nav>
 
         <div class="flex items-center gap-2">
           <button
-            id="toggle-blackhole"
-            type="button"
-            class="hidden xl:inline-flex items-center rounded-full px-3 py-1.5 border border-white/20 text-[11px] font-mono-label text-white/80 hover:text-white transition"
-          >
-            Sparkle: ON
-          </button>
-          <button
             id="toggle-theme"
             type="button"
-            class="inline-flex items-center rounded-full px-3 py-1.5 border border-white/20 text-[11px] font-mono-label text-white/80 hover:text-white transition"
+            class="hidden sm:inline-flex items-center rounded-full px-3 py-1.5 border border-white/15 text-[11px] font-mono-label text-white/75 hover:text-white transition"
           >
             Daylight
           </button>
-          <span id="ist-clock" class="hidden md:inline font-mono-label text-[11px] text-slate-400 px-1"></span>
-          <a
-            href="https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv"
-            target="_blank"
-            rel="noopener"
-            class="hidden sm:inline-flex btn-whatsapp px-3.5 py-2 text-xs"
-          >
-            Join Projects
+          <a href="./demo.html" class="btn-cyan px-3.5 py-2 text-xs">
+            Book Demo
           </a>
           <a href="./launchpad.html" class="btn-gold px-3.5 py-2 text-xs">
             Apply →
@@ -72,11 +57,10 @@
       </div>
     </header>
 
-    <main id="top" class="max-w-7xl mx-auto px-5 sm:px-8 pt-10 sm:pt-14 pb-20 space-y-20">
-      <!-- Umbrella Hero: Two Engines. One Ecosystem. -->
-      <section id="engines" class="space-y-8">
-        <!-- Official Wide 16:9 Company Banner -->
-        <div class="inst-card rounded-2xl p-2 sm:p-3 overflow-hidden">
+    <main id="top" class="max-w-5xl mx-auto px-5 sm:px-8 pt-10 sm:pt-14 pb-16 space-y-16 sm:space-y-24">
+      <!-- 1. HERO: Official Wide Banner + Concise Two Engines -->
+      <section class="reveal space-y-8">
+        <div class="inst-card rounded-2xl p-2 overflow-hidden">
           <img
             src="./assets/aurelia-banner.jpg?v=3"
             alt="Aurelia Business Solutions — Co-creating the future, powered by trust."
@@ -85,676 +69,160 @@
           />
         </div>
 
-        <div class="max-w-4xl space-y-4">
-          <div class="flex flex-wrap items-center gap-2.5">
-            <span class="badge-gold">Co-creating the future, powered by trust</span>
-            <span class="badge-cyan">Business Solutions · Student ↔ Industry &amp; VC</span>
-          </div>
-
-          <h1 class="font-display text-4xl sm:text-6xl font-bold tracking-tight leading-[1.05]">
+        <div class="max-w-2xl space-y-3">
+          <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-tight leading-[1.08]">
             Two Engines. <span class="text-[#FF9E44]">One Ecosystem.</span>
           </h1>
-
-          <p class="text-sm sm:text-lg leading-relaxed max-w-3xl opacity-80">
-            <strong>Aurelia Business Solutions</strong> builds enterprise operational infrastructure for growing companies — including our flagship <strong>Car Dealership CRM</strong> — and operates a curated launchpad connecting <strong>final-year students</strong> directly with <strong>Industries &amp; Venture Capitalists</strong>.
+          <p class="text-sm sm:text-base opacity-75 leading-relaxed">
+            Operational software built for car dealerships, and a focused launchpad connecting final-year builders with industries &amp; venture capitalists.
           </p>
         </div>
 
-        <!-- Side-by-Side Equal-Weight Engine Cards -->
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          <!-- ENGINE 01: Business Solutions Platform -->
-          <article class="inst-card inst-card-cyan rounded-2xl p-7 sm:p-8 flex flex-col justify-between gap-6">
-            <div class="space-y-4">
-              <div class="flex items-center justify-between gap-3">
-                <span class="badge-cyan">Engine 01 · Enterprise OS</span>
-                <span class="font-mono-label text-xs text-slate-400">B2B / SME</span>
-              </div>
-              <h2 class="font-display text-2xl sm:text-3xl font-bold">
-                Business Solutions Platform
-              </h2>
-              <p class="text-sm opacity-75 leading-relaxed">
-                Replace fragmented software with <strong>OneDesk 360</strong>: unified Custom ERP, Sales CRM, WhatsApp &amp; Meta Automation, Digital/IT Retainers, Events, Manpower Attendance/Payroll, and GST Billing &amp; P&amp;L.
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <article class="inst-card rounded-2xl p-6 flex flex-col justify-between gap-5">
+            <div class="space-y-2">
+              <span class="font-mono-label text-[10px] uppercase tracking-[0.14em] text-[#7DD3FC]">Engine 01 · Business Solutions</span>
+              <h2 class="font-display text-xl font-bold">Car Dealership CRM</h2>
+              <p class="text-xs sm:text-sm opacity-70 leading-relaxed">
+                From first lead to service follow-up — one calm, multi-branch showroom system.
               </p>
-              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 text-xs font-medium opacity-85">
-                <li class="flex items-center gap-2"><span class="text-[#38BDF8]">■</span> Custom ERP &amp; CRM</li>
-                <li class="flex items-center gap-2"><span class="text-[#38BDF8]">■</span> WhatsApp &amp; Meta Live</li>
-                <li class="flex items-center gap-2"><span class="text-[#38BDF8]">■</span> Digital, IT &amp; AMC Desk</li>
-                <li class="flex items-center gap-2"><span class="text-[#38BDF8]">■</span> Manpower, GST &amp; P&amp;L</li>
-              </ul>
             </div>
-            <div class="flex flex-wrap items-center gap-3 pt-2 border-t border-slate-500/20">
-              <a href="#dealership" class="btn-cyan px-5 py-2.5 text-sm">
-                Car Dealership CRM →
-              </a>
-              <a href="#suites" class="btn-outline px-5 py-2.5 text-sm">
-                Explore OneDesk 360
-              </a>
-              <a
-                href="https://3idiots-studio-crm.vercel.app/login"
-                target="_blank"
-                rel="noopener"
-                class="btn-outline px-5 py-2.5 text-sm"
-              >
-                Workspace Login
-              </a>
+            <div class="flex flex-wrap gap-2.5">
+              <a href="#dealership" class="btn-cyan px-4 py-2 text-xs">Watch Video ↓</a>
+              <a href="./demo.html" class="btn-outline px-4 py-2 text-xs">Book Demo</a>
             </div>
           </article>
 
-          <!-- ENGINE 02: Student -> Industry & VC Bridge -->
-          <article class="inst-card inst-card-gold rounded-2xl p-7 sm:p-8 flex flex-col justify-between gap-6">
-            <div class="space-y-4">
-              <div class="flex items-center justify-between gap-3">
-                <span class="badge-gold">Engine 02 · Aurelia Launchpad</span>
-                <span class="font-mono-label text-xs text-slate-400">COHORT 01</span>
-              </div>
-              <h2 class="font-display text-2xl sm:text-3xl font-bold">
-                Final-Year Student → Industry &amp; VC Bridge
-              </h2>
-              <p class="text-sm opacity-75 leading-relaxed">
-                A cohort-based launchpad where final-year builders ship real-world demos, tackle live industry briefs, present at curated Demo Days, and unlock direct placement &amp; venture funding pathways.
+          <article class="inst-card rounded-2xl p-6 flex flex-col justify-between gap-5">
+            <div class="space-y-2">
+              <span class="font-mono-label text-[10px] uppercase tracking-[0.14em] text-[#FFB36B]">Engine 02 · Final-Year Builders</span>
+              <h2 class="font-display text-xl font-bold">Aurelia Launchpad</h2>
+              <p class="text-xs sm:text-sm opacity-70 leading-relaxed">
+                Ship real work in Cohort 01 and earn direct access to industries, mentors &amp; VCs.
               </p>
-              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 text-xs font-medium opacity-85">
-                <li class="flex items-center gap-2"><span class="text-[#E5B95C]">■</span> Real Cohort Projects</li>
-                <li class="flex items-center gap-2"><span class="text-[#E5B95C]">■</span> Industry Hiring Pipelines</li>
-                <li class="flex items-center gap-2"><span class="text-[#E5B95C]">■</span> Curated VC Demo Days</li>
-                <li class="flex items-center gap-2"><span class="text-[#E5B95C]">■</span> Placement &amp; Funding Paths</li>
-              </ul>
             </div>
-            <div class="flex flex-wrap items-center gap-3 pt-2 border-t border-slate-500/20">
-              <a href="./launchpad.html" class="btn-gold px-5 py-2.5 text-sm">
-                Apply for Cohort 01 →
-              </a>
-              <a
-                href="https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv"
-                target="_blank"
-                rel="noopener"
-                class="btn-whatsapp px-5 py-2.5 text-sm"
-              >
-                Join Projects Channel
-              </a>
+            <div class="flex flex-wrap gap-2.5">
+              <a href="./launchpad.html" class="btn-gold px-4 py-2 text-xs">Apply Cohort 01 →</a>
+              <a href="https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv" target="_blank" rel="noopener" class="btn-whatsapp px-4 py-2 text-xs">WhatsApp</a>
             </div>
           </article>
-        </div>
-
-        <!-- Institutional Metrics Strip -->
-        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
-          <div class="inst-card rounded-xl p-4">
-            <div class="font-display text-2xl font-bold text-[#38BDF8]">02</div>
-            <div class="font-mono-label text-[10px] uppercase tracking-wider text-slate-400 mt-1">Core Engines</div>
-          </div>
-          <div class="inst-card rounded-xl p-4">
-            <div class="font-display text-2xl font-bold">06</div>
-            <div class="font-mono-label text-[10px] uppercase tracking-wider text-slate-400 mt-1">OneDesk Suites</div>
-          </div>
-          <div class="inst-card rounded-xl p-4">
-            <div class="font-display text-2xl font-bold text-[#E5B95C]">04</div>
-            <div class="font-mono-label text-[10px] uppercase tracking-wider text-slate-400 mt-1">Stakeholder Tracks</div>
-          </div>
-          <div class="inst-card rounded-xl p-4">
-            <div class="font-display text-2xl font-bold text-emerald-400">LIVE</div>
-            <div class="font-mono-label text-[10px] uppercase tracking-wider text-slate-400 mt-1">Cohort 01 Intake</div>
-          </div>
         </div>
       </section>
 
-      <!-- Dedicated Vertical Showcase: Automotive / Car Dealership CRM (OneDesk 360) -->
-      <section id="dealership" class="inst-card inst-card-cyan rounded-2xl p-7 sm:p-10 space-y-8">
-        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
-          <div class="space-y-3 max-w-3xl">
-            <div class="flex flex-wrap items-center gap-2">
-              <span class="badge-cyan">OneDesk 360 · Car Dealership Suite</span>
-              <span class="badge-gold">Multi-Branch Showroom OS</span>
-            </div>
-            <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight">
-              Built for Car Dealership Comfort — <span class="text-[#38BDF8]">From First Lead to Service Follow-Up.</span>
+      <!-- 2. CAR DEALERSHIP CRM: Interactive Video + Direct Demo -->
+      <section id="dealership" class="reveal space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div class="space-y-2 max-w-xl">
+            <span class="font-mono-label text-[10px] uppercase tracking-[0.14em] text-[#7DD3FC]">OneDesk 360 · Dealership Suite</span>
+            <h2 class="font-display text-2xl sm:text-4xl font-bold tracking-tight">
+              From First Lead to <span class="text-[#38BDF8]">Service Follow-Up</span>
             </h2>
-            <p class="text-sm sm:text-base opacity-80 leading-relaxed">
-              Replace scattered Excel sheets, missed showroom callbacks, and disconnected tools with one calm, unified multi-branch dealership system — purpose-built to run your entire customer lifecycle without friction.
+            <p class="text-sm opacity-70">
+              Leads, follow-ups, test drives, bookings, stock &amp; service — built for multi-branch comfort.
             </p>
           </div>
-          <div class="flex flex-wrap gap-3 shrink-0">
-            <a href="./demo.html" class="btn-cyan px-5 py-2.5 text-sm">
-              Book Dealership Demo →
-            </a>
-            <a
-              href="https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv"
-              target="_blank"
-              rel="noopener"
-              class="btn-outline px-5 py-2.5 text-sm"
-            >
-              Talk on WhatsApp
-            </a>
-          </div>
+          <a href="./demo.html" class="btn-cyan px-5 py-2.5 text-sm shrink-0">
+            Book Google Meet Demo →
+          </a>
         </div>
 
-        <!-- Interactive Snap-Cut Promo Video (with Corporate Music) -->
-        <div class="rounded-2xl border border-[#38BDF8]/30 bg-black/35 p-3 sm:p-4 space-y-3">
-          <div class="flex flex-wrap items-center justify-between gap-2 px-1">
-            <div class="flex items-center gap-2">
-              <span class="badge-gold">Interactive Video · 22s Snap-Cut</span>
-              <span class="text-xs opacity-70 hidden sm:inline">Click any chapter below to jump</span>
-            </div>
-            <a href="./assets/dealership-crm-promo.mp4" download="Aurelia-Dealership-CRM-Promo.mp4" class="text-xs font-mono-label text-[#7DD3FC] hover:underline">
-              Download MP4 ↓
-            </a>
-          </div>
+        <div class="inst-card rounded-2xl p-3 sm:p-4 space-y-3">
           <video
             id="dealership-promo-video"
             controls
             playsinline
             preload="metadata"
             poster="./assets/dealership-crm-preview.jpg?v=2"
-            class="w-full h-auto rounded-xl border border-white/10 block bg-[#1D0518]"
+            class="w-full h-auto rounded-xl block bg-[#1D0518]"
           >
             <source src="./assets/dealership-crm-promo.mp4" type="video/mp4" />
           </video>
-          <div class="flex flex-wrap gap-2 pt-1">
-            <button type="button" data-seek="0" class="rounded-full border border-white/15 bg-white/[0.06] hover:border-[#F97316] px-3 py-1.5 text-[11px] font-mono-label transition">01 · Intro</button>
-            <button type="button" data-seek="2.5" class="rounded-full border border-white/15 bg-white/[0.06] hover:border-[#F97316] px-3 py-1.5 text-[11px] font-mono-label transition">02 · Hook</button>
-            <button type="button" data-seek="5" class="rounded-full border border-white/15 bg-white/[0.06] hover:border-[#38BDF8] px-3 py-1.5 text-[11px] font-mono-label transition">03 · Showroom OS</button>
-            <button type="button" data-seek="7.5" class="rounded-full border border-white/15 bg-white/[0.06] hover:border-[#F97316] px-3 py-1.5 text-[11px] font-mono-label transition">04 · Leads</button>
-            <button type="button" data-seek="10" class="rounded-full border border-white/15 bg-white/[0.06] hover:border-[#38BDF8] px-3 py-1.5 text-[11px] font-mono-label transition">05 · Test Drives</button>
-            <button type="button" data-seek="12.5" class="rounded-full border border-white/15 bg-white/[0.06] hover:border-[#D946EF] px-3 py-1.5 text-[11px] font-mono-label transition">06 · Service</button>
-            <button type="button" data-seek="15" class="rounded-full border border-white/15 bg-white/[0.06] hover:border-[#38BDF8] px-3 py-1.5 text-[11px] font-mono-label transition">07 · Stack</button>
-            <button type="button" data-seek="18" class="rounded-full border border-white/15 bg-white/[0.06] hover:border-[#F97316] px-3 py-1.5 text-[11px] font-mono-label transition">08 · Book Demo</button>
-          </div>
-        </div>
 
-        <!-- Product Showcase Visual (White-label Car Dealership CRM) -->
-        <div class="rounded-2xl border border-slate-500/20 bg-black/30 p-2 sm:p-3 overflow-hidden">
-          <img
-            src="./assets/dealership-crm-preview.jpg?v=2"
-            alt="OneDesk 360 Car Dealership CRM — Leads, Test Drives, Bookings, Stock & Service Follow-Up"
-            loading="eager"
-            class="w-full h-auto rounded-xl block"
-          />
-        </div>
-
-        <!-- End-to-End Lifecycle Strip -->
-        <div class="space-y-3">
-          <div class="font-mono-label text-[11px] uppercase tracking-wider text-slate-400">
-            End-to-End Showroom Lifecycle
-          </div>
-          <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2.5 text-center">
-            <div class="rounded-lg border border-slate-500/20 bg-black/25 px-3 py-2.5 text-xs font-semibold">01 · Leads</div>
-            <div class="rounded-lg border border-slate-500/20 bg-black/25 px-3 py-2.5 text-xs font-semibold">02 · Follow-Ups</div>
-            <div class="rounded-lg border border-slate-500/20 bg-black/25 px-3 py-2.5 text-xs font-semibold">03 · Test Drives</div>
-            <div class="rounded-lg border border-slate-500/20 bg-black/25 px-3 py-2.5 text-xs font-semibold">04 · Bookings &amp; Quotes</div>
-            <div class="rounded-lg border border-slate-500/20 bg-black/25 px-3 py-2.5 text-xs font-semibold">05 · Approvals</div>
-            <div class="rounded-lg border border-slate-500/20 bg-black/25 px-3 py-2.5 text-xs font-semibold">06 · Stock</div>
-            <div class="rounded-lg border border-[#38BDF8]/35 bg-[#38BDF8]/10 px-3 py-2.5 text-xs font-semibold text-[#38BDF8]">07 · Service Follow-Up</div>
-          </div>
-        </div>
-
-        <!-- 3 Core Dealership Selling Points -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <div class="rounded-xl border border-slate-500/20 bg-black/20 p-5 space-y-2">
-            <div class="font-mono-label text-[11px] uppercase tracking-wider text-[#38BDF8]">Dealer Comfort</div>
-            <h3 class="font-display text-lg font-bold">One Multi-Branch Showroom System</h3>
-            <p class="text-xs opacity-75 leading-relaxed">
-              Eliminates scattered Excel sheets and missed follow-ups. Staff, managers, and branch heads work in one clean pipeline with role-based access, approvals, and private customer document vault.
-            </p>
-          </div>
-          <div class="rounded-xl border border-slate-500/20 bg-black/20 p-5 space-y-2">
-            <div class="font-mono-label text-[11px] uppercase tracking-wider text-[#E5B95C]">Omnichannel Capture</div>
-            <h3 class="font-display text-lg font-bold">Every Lead Captured Automatically</h3>
-            <p class="text-xs opacity-75 leading-relaxed">
-              Unifies Meta Lead Ads, WhatsApp inbox, Google inquiries, and Voice AI post-call logging directly into the sales advisor's follow-up queue — zero manual copy-pasting.
-            </p>
-          </div>
-          <div class="rounded-xl border border-slate-500/20 bg-black/20 p-5 space-y-2">
-            <div class="font-mono-label text-[11px] uppercase tracking-wider text-emerald-400">Retention &amp; Security</div>
-            <h3 class="font-display text-lg font-bold">Delivery to Service Lifecycle</h3>
-            <p class="text-xs opacity-75 leading-relaxed">
-              Tracks vehicle stock, bookings, quotes, and post-delivery service follow-ups with CSV/Excel DMS import, live reports, and encrypted integration credentials.
-            </p>
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+            <div class="flex flex-wrap gap-1.5">
+              <button type="button" data-seek="0" class="chapter-pill">Intro</button>
+              <button type="button" data-seek="5" class="chapter-pill">Overview</button>
+              <button type="button" data-seek="7.5" class="chapter-pill">Leads</button>
+              <button type="button" data-seek="10" class="chapter-pill">Test Drives</button>
+              <button type="button" data-seek="12.5" class="chapter-pill">Service</button>
+              <button type="button" data-seek="18" class="chapter-pill">Demo</button>
+            </div>
+            <a href="./assets/dealership-crm-promo.mp4" download="Aurelia-Dealership-CRM-Promo.mp4" class="text-[11px] font-mono-label text-[#7DD3FC] hover:underline px-1">
+              Download MP4 ↓
+            </a>
           </div>
         </div>
       </section>
 
-      <!-- 4-Way Institutional Stakeholder Matrix -->
-      <section id="ecosystem" class="space-y-8">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-500/20 pb-5">
-          <div>
-            <span class="badge-cyan">Ecosystem Architecture</span>
-            <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight mt-3">
-              Built for Businesses, Industries, VCs &amp; Final-Year Builders.
-            </h2>
-          </div>
-          <p class="text-xs sm:text-sm opacity-70 max-w-md">
-            Structured value delivery across all four sides of our operational and venture network.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-          <div class="lg:col-span-5 inst-card inst-card-gold rounded-2xl p-3 flex flex-col justify-between gap-3">
-            <img
-              src="./assets/aurelia-banner-square.jpg"
-              alt="Aurelia Business Solutions — Co-creating the future, powered by trust."
-              loading="eager"
-              class="w-full h-auto rounded-xl block"
-            />
-            <div class="px-2 pb-1 flex items-center justify-between text-xs opacity-80">
-              <span class="font-mono-label uppercase tracking-wider text-[#FF9E44]">Official Brand</span>
-              <span>Co-creating the future</span>
-            </div>
-          </div>
-
-          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
-          <article class="inst-card rounded-2xl p-6 space-y-4">
-            <div class="flex items-center justify-between">
-              <span class="badge-cyan">Business Solutions</span>
-              <span class="font-mono-label text-xs text-slate-400">01</span>
-            </div>
-            <h3 class="font-display text-2xl font-bold">Businesses &amp; Operating Teams</h3>
-            <p class="text-sm opacity-75 leading-relaxed">
-              Deploy custom ERP, Sales CRM, WhatsApp/Meta Automation, Digital/IT retainers, and Manpower Ops with GST billing and CA-ready GSTR-1 P&amp;L.
-            </p>
-            <a href="#suites" class="inline-flex text-xs font-mono-label uppercase tracking-wider text-[#38BDF8] hover:underline">
-              Inspect OneDesk 360 Suites →
-            </a>
-          </article>
-
-          <article class="inst-card rounded-2xl p-6 space-y-4">
-            <div class="flex items-center justify-between">
-              <span class="badge-cyan">Industry Partnerships</span>
-              <span class="font-mono-label text-xs text-slate-400">02</span>
-            </div>
-            <h3 class="font-display text-2xl font-bold">Industries &amp; Enterprises</h3>
-            <p class="text-sm opacity-75 leading-relaxed">
-              Access vetted hiring pipelines, sponsor live capstone briefs solved by final-year cohorts, and commission custom B2B software builds.
-            </p>
-            <a href="https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv" target="_blank" rel="noopener" class="inline-flex text-xs font-mono-label uppercase tracking-wider text-[#38BDF8] hover:underline">
-              Partner via Projects Channel →
-            </a>
-          </article>
-
-          <article class="inst-card rounded-2xl p-6 space-y-4">
-            <div class="flex items-center justify-between">
-              <span class="badge-gold">VC &amp; Investor Access</span>
-              <span class="font-mono-label text-xs text-slate-400">03</span>
-            </div>
-            <h3 class="font-display text-2xl font-bold">Venture Capitalists &amp; Angels</h3>
-            <p class="text-sm opacity-75 leading-relaxed">
-              Attend curated Demo Days, review vetted student-founder deal flow with working demos, and receive thesis-aligned introductions.
-            </p>
-            <a href="https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv" target="_blank" rel="noopener" class="inline-flex text-xs font-mono-label uppercase tracking-wider text-[#E5B95C] hover:underline">
-              Request Demo Day Access →
-            </a>
-          </article>
-
-          <article class="inst-card rounded-2xl p-6 space-y-4">
-            <div class="flex items-center justify-between">
-              <span class="badge-gold">Student Launchpad</span>
-              <span class="font-mono-label text-xs text-slate-400">04</span>
-            </div>
-            <h3 class="font-display text-2xl font-bold">Final-Year Students &amp; Builders</h3>
-            <p class="text-sm opacity-75 leading-relaxed">
-              Join high-output cohort projects, learn directly from operators and mentors, and unlock direct placement &amp; seed-funding pathways.
-            </p>
-            <a href="./launchpad.html" class="inline-flex text-xs font-mono-label uppercase tracking-wider text-[#E5B95C] hover:underline">
-              Submit Cohort 01 Application →
-            </a>
-          </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- Aurelia Launchpad Workflow Band -->
-      <section id="launchpad" class="inst-card inst-card-gold rounded-2xl p-7 sm:p-10 space-y-8">
-        <div class="rounded-2xl border border-white/15 bg-black/20 p-2 overflow-hidden">
+      <!-- 3. AURELIA LAUNCHPAD: Clean Banner + Direct CTAs -->
+      <section id="launchpad" class="reveal space-y-5">
+        <div class="inst-card rounded-2xl p-2 overflow-hidden">
           <img
             src="./assets/launchpad-banner.jpg"
             alt="Aurelia Launchpad — Build Real. Get In The Room."
-            loading="eager"
+            loading="lazy"
             class="w-full h-auto rounded-xl block"
           />
         </div>
 
-        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
-          <div class="space-y-3 max-w-2xl">
-            <span class="badge-gold">Engine 02 · Execution Pipeline</span>
-            <h2 class="font-display text-3xl sm:text-4xl font-bold">
-              How Final-Year Students Reach Industry &amp; VCs
-            </h2>
-            <p class="text-sm opacity-75">
-              Every introduction is earned through proof of work — turning final-year momentum into real placement, startup, and investor outcomes.
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 px-1">
+          <div class="space-y-1 max-w-lg">
+            <h2 class="font-display text-2xl font-bold">Build Real. Get In The Room.</h2>
+            <p class="text-sm opacity-70">
+              Exclusively for final-year students ready to ship demos and connect with industries &amp; VCs.
             </p>
           </div>
-          <div class="flex flex-wrap gap-3">
-            <a href="./launchpad.html" class="btn-gold px-5 py-2.5 text-sm">
-              Apply Now (Students) →
-            </a>
-            <a
-              href="https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv"
-              target="_blank"
-              rel="noopener"
-              class="btn-whatsapp px-5 py-2.5 text-sm"
-            >
-              Join WhatsApp Projects
-            </a>
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          <div class="rounded-xl border border-slate-500/20 bg-black/20 p-5">
-            <div class="font-mono-label text-xs text-[#E5B95C] font-semibold">STEP 01</div>
-            <h3 class="font-display text-lg font-bold mt-2">Cohort Selection</h3>
-            <p class="text-xs opacity-70 mt-1.5 leading-relaxed">
-              Apply via the Cohort 01 form and get grouped with high-output final-year builders.
-            </p>
-          </div>
-          <div class="rounded-xl border border-slate-500/20 bg-black/20 p-5">
-            <div class="font-mono-label text-xs text-[#E5B95C] font-semibold">STEP 02</div>
-            <h3 class="font-display text-lg font-bold mt-2">Industry-Grade Build</h3>
-            <p class="text-xs opacity-70 mt-1.5 leading-relaxed">
-              Ship live capstone briefs or startup demos with weekly operator &amp; mentor reviews.
-            </p>
-          </div>
-          <div class="rounded-xl border border-slate-500/20 bg-black/20 p-5">
-            <div class="font-mono-label text-xs text-[#E5B95C] font-semibold">STEP 03</div>
-            <h3 class="font-display text-lg font-bold mt-2">Curated Demo Day</h3>
-            <p class="text-xs opacity-70 mt-1.5 leading-relaxed">
-              Present working products directly to hiring leaders, executives, and venture investors.
-            </p>
-          </div>
-          <div class="rounded-xl border border-slate-500/20 bg-black/20 p-5">
-            <div class="font-mono-label text-xs text-[#E5B95C] font-semibold">STEP 04</div>
-            <h3 class="font-display text-lg font-bold mt-2">Placement &amp; VC Flow</h3>
-            <p class="text-xs opacity-70 mt-1.5 leading-relaxed">
-              Convert proof of work into direct hiring pipelines, warm intros, and funding talks.
-            </p>
+          <div class="flex flex-wrap gap-2.5 shrink-0">
+            <a href="./launchpad.html" class="btn-gold px-5 py-2.5 text-sm">Apply Now →</a>
+            <a href="https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv" target="_blank" rel="noopener" class="btn-whatsapp px-5 py-2.5 text-sm">Join Projects</a>
           </div>
         </div>
       </section>
 
-      <!-- Interactive OneDesk 360 Module Inspector -->
-      <section id="suites" class="space-y-6">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-500/20 pb-5">
-          <div>
-            <span class="badge-cyan">Engine 01 · Product Suite</span>
-            <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight mt-3">
-              Inside <span class="text-[#38BDF8]">OneDesk 360</span>
-            </h2>
-          </div>
-          <p class="text-xs sm:text-sm opacity-70 max-w-md">
-            Switch modules below to inspect the operational stack deployed for Aurelia Business Systems clients.
-          </p>
-        </div>
-
-        <div class="inst-card rounded-xl p-2 flex items-center gap-1.5 overflow-x-auto" role="tablist">
-          <button type="button" class="dock-tab active" data-tab-target="overview" role="tab" aria-selected="true">
-            <span>Overview</span>
-          </button>
-          <button type="button" class="dock-tab" data-tab-target="sales" role="tab" aria-selected="false">
-            <span>Sales CRM &amp; Pipeline</span>
-          </button>
-          <button type="button" class="dock-tab" data-tab-target="automation" role="tab" aria-selected="false">
-            <span>WhatsApp &amp; Meta</span>
-          </button>
-          <button type="button" class="dock-tab" data-tab-target="digital" role="tab" aria-selected="false">
-            <span>Digital &amp; IT</span>
-          </button>
-          <button type="button" class="dock-tab" data-tab-target="events" role="tab" aria-selected="false">
-            <span>Events &amp; Creators</span>
-          </button>
-          <button type="button" class="dock-tab" data-tab-target="finance" role="tab" aria-selected="false">
-            <span>Manpower, GST &amp; Assets</span>
-          </button>
-        </div>
-
-        <div class="inst-card rounded-2xl overflow-hidden">
-          <div class="h-11 px-5 border-b border-slate-500/20 flex items-center justify-between bg-black/25">
-            <span class="font-mono-label text-[11px] text-slate-400">ONEDESK_360 // MODULE_INSPECTOR</span>
-            <span class="font-mono-label text-[11px] text-[#38BDF8] font-semibold">PRODUCTION</span>
-          </div>
-
-          <div class="p-6 sm:p-8">
-            <div class="tab-panel active space-y-6" data-tab-panel="overview">
-              <img
-                src="./assets/onedesk-banner.svg"
-                alt="OneDesk 360 Banner"
-                class="w-full rounded-xl border border-slate-500/20"
-              />
-              <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
-                <div class="rounded-xl bg-black/20 border border-slate-500/20 p-4 space-y-1.5">
-                  <div class="text-[#38BDF8] font-semibold text-sm">Founder-Grade Role Builder</div>
-                  <p class="opacity-70">Granular None / Read / Write permissions per module, branch isolation, and Founder-only delete controls.</p>
-                </div>
-                <div class="rounded-xl bg-black/20 border border-slate-500/20 p-4 space-y-1.5">
-                  <div class="text-[#E5B95C] font-semibold text-sm">Multi-Branch Operations</div>
-                  <p class="opacity-70">Switch city hubs instantly, compare branch P&amp;L, and enforce clean staff access per location.</p>
-                </div>
-                <div class="rounded-xl bg-black/20 border border-slate-500/20 p-4 space-y-1.5">
-                  <div class="text-emerald-400 font-semibold text-sm">Instant Client Proposals</div>
-                  <p class="opacity-70">Send shareable quote links—clients e-sign online and auto-generate a GST Tax Invoice.</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="tab-panel" data-tab-panel="sales">
-              <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-                <div class="lg:col-span-6 space-y-4">
-                  <span class="badge-cyan">Sales CRM &amp; Pipeline</span>
-                  <h3 class="font-display text-2xl sm:text-3xl font-bold">Every Lead, Follow-up &amp; Customer 360</h3>
-                  <ul class="space-y-2 text-xs sm:text-sm opacity-80">
-                    <li>• <strong>Drag-and-Drop Pipeline</strong>: Enquiry → Pitch → Contracted → Live → Settled.</li>
-                    <li>• <strong>B2B &amp; B2C Customer Directory</strong>: GSTIN, Instagram handle, WhatsApp deep-links, and 1-click conversion.</li>
-                    <li>• <strong>Today &amp; Overdue Follow-ups</strong>: Never drop a hot lead with priority SLA reminders.</li>
-                  </ul>
-                </div>
-                <div class="lg:col-span-6 rounded-xl bg-black/25 border border-slate-500/20 p-5 space-y-3">
-                  <div class="flex items-center justify-between text-xs font-semibold">
-                    <span>Live Pipeline Velocity</span>
-                    <span class="text-emerald-400 font-mono-label">AUTO_SYNC</span>
-                  </div>
-                  <div class="grid grid-cols-2 gap-3 text-xs">
-                    <div class="rounded-lg bg-white/5 p-3 border border-slate-500/20">
-                      <div class="opacity-65">Stage 1 · Enquiry</div>
-                      <div class="font-bold mt-1">18 Active Deals</div>
-                      <div class="h-1.5 rounded-full bg-white/10 mt-2 overflow-hidden">
-                        <div class="h-full bg-[#38BDF8] anim-progress"></div>
-                      </div>
-                    </div>
-                    <div class="rounded-lg bg-white/5 p-3 border border-slate-500/20">
-                      <div class="opacity-65">Stage 3 · Contracted</div>
-                      <div class="font-bold mt-1 text-[#E5B95C]">₹28.4L Locked</div>
-                      <div class="h-1.5 rounded-full bg-white/10 mt-2 overflow-hidden">
-                        <div class="h-full bg-[#E5B95C] anim-progress"></div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="tab-panel" data-tab-panel="automation">
-              <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-                <div class="lg:col-span-6">
-                  <img
-                    src="./assets/onedesk-automation.jpg"
-                    alt="OneDesk 360 WhatsApp and Meta Automation"
-                    class="w-full h-64 object-cover rounded-xl border border-slate-500/20"
-                  />
-                </div>
-                <div class="lg:col-span-6 space-y-4">
-                  <span class="badge-cyan">Live Omnichannel Connectors</span>
-                  <h3 class="font-display text-2xl sm:text-3xl font-bold">WhatsApp, Instagram, Facebook &amp; YouTube</h3>
-                  <ul class="space-y-2 text-xs sm:text-sm opacity-80">
-                    <li>• <strong>Unified Live Inbox</strong>: Reply to WhatsApp Cloud &amp; Instagram DMs inside one thread.</li>
-                    <li>• <strong>IG Comment-to-DM &amp; Lead Ads</strong>: Trigger instant template replies and qualify leads automatically.</li>
-                    <li>• <strong>24h Window Guardrails &amp; Drip Sequences</strong>: Compliant template dispatch with full execution logs.</li>
-                  </ul>
-                  <div class="rounded-lg bg-[#38BDF8]/10 border border-[#38BDF8]/30 p-3 text-xs font-mono-label text-[#38BDF8]">
-                    FLOW: <span id="live-automation-ticker">IG Comment 'PRICE' detected → Auto-DM sent in 1.2s</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="tab-panel" data-tab-panel="digital">
-              <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-                <div class="lg:col-span-6 space-y-4">
-                  <span class="badge-cyan">Digital &amp; IT Suite</span>
-                  <h3 class="font-display text-2xl sm:text-3xl font-bold">Recurring Retainers, AMC &amp; Support Tickets</h3>
-                  <ul class="space-y-2 text-xs sm:text-sm opacity-80">
-                    <li>• <strong>MRR &amp; Retainer Contracts</strong>: Track Meta/Google Ads, SEO, Website/App Dev, and Manpower AMCs.</li>
-                    <li>• <strong>1-Click GST Invoice Generation</strong>: Turn any retainer into an official GST Tax Invoice automatically.</li>
-                    <li>• <strong>SLA Support Desk</strong>: Auto-numbered tickets (<code>TKT-0001+</code>) with priority levels and resolution logs.</li>
-                  </ul>
-                </div>
-                <div class="lg:col-span-6 rounded-xl bg-black/25 border border-slate-500/20 p-5 space-y-3 text-xs">
-                  <div class="flex items-center justify-between">
-                    <span class="font-bold">Meta Ads &amp; Web AMC Retainer</span>
-                    <span class="rounded bg-emerald-500/20 text-emerald-400 px-2 py-0.5 font-mono-label">ACTIVE</span>
-                  </div>
-                  <div class="flex items-center justify-between opacity-80">
-                    <span>Monthly Fee: ₹40,000 + 18% GST</span>
-                    <span class="font-mono-label text-[#38BDF8]">Next: 01 Jan</span>
-                  </div>
-                  <div class="rounded-lg bg-[#E5B95C]/10 border border-[#E5B95C]/30 p-3 flex items-center justify-between">
-                    <span>1-Click Bill → <strong>3IS/26-27/0001 (₹47,200)</strong></span>
-                    <span class="text-[#E5B95C] font-mono-label">PDF READY</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="tab-panel" data-tab-panel="events">
-              <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-                <div class="lg:col-span-6 space-y-4">
-                  <span class="badge-gold">Events, Creators &amp; Vendors</span>
-                  <h3 class="font-display text-2xl sm:text-3xl font-bold">126+ Creator Roster, Run-of-Show &amp; Vendor POs</h3>
-                  <ul class="space-y-2 text-xs sm:text-sm opacity-80">
-                    <li>• <strong>Influencer Roster &amp; Excel Import</strong>: Filter by city, niche, Nano-to-Celeb tier, and rate cards.</li>
-                    <li>• <strong>Event Production Hub</strong>: Manage venues, guest RSVPs, checklists, and Run-of-Show timelines.</li>
-                    <li>• <strong>Vendor Purchase Orders</strong>: Issue multi-line POs (<code>PO/26-27/0001</code>) and download formatted PO PDFs.</li>
-                  </ul>
-                </div>
-                <div class="lg:col-span-6 rounded-xl bg-black/25 border border-slate-500/20 p-5 space-y-3 text-xs">
-                  <div class="flex items-center justify-between">
-                    <span class="font-bold">Creator &amp; Vendor Command</span>
-                    <span class="text-[#E5B95C] font-mono-label">126+ CREATORS</span>
-                  </div>
-                  <div class="space-y-2">
-                    <div class="flex justify-between rounded-lg bg-white/5 p-2.5">
-                      <span>Venue &amp; LED Wall PO</span>
-                      <span class="font-mono-label text-[#38BDF8]">PO/26-27/0001 · BILLED</span>
-                    </div>
-                    <div class="flex justify-between rounded-lg bg-white/5 p-2.5">
-                      <span>Creator TDS Payout Voucher</span>
-                      <span class="text-emerald-400 font-mono-label">194J AUTO</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="tab-panel" data-tab-panel="finance">
-              <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-                <div class="lg:col-span-6">
-                  <img
-                    src="./assets/onedesk-finance-ops.jpg"
-                    alt="OneDesk 360 GST Finance, P&L and Attendance"
-                    class="w-full h-64 object-cover rounded-xl border border-slate-500/20"
-                  />
-                </div>
-                <div class="lg:col-span-6 space-y-4">
-                  <span class="badge-cyan">Manpower, Finance ERP &amp; Assets</span>
-                  <h3 class="font-display text-2xl sm:text-3xl font-bold">Attendance, Payroll PDFs, True P&amp;L &amp; Assets</h3>
-                  <ul class="space-y-2 text-xs sm:text-sm opacity-80">
-                    <li>• <strong>Hybrid Manpower Ops</strong>: Supervisor grid + worker self check-in link (<code>/checkin/[token]</code>) + PF/ESI Payslip PDFs.</li>
-                    <li>• <strong>True P&amp;L &amp; GSTR-1 CA Excel</strong>: Revenue minus Payroll, Payouts, POs &amp; Expenses with 4-sheet <code>.xlsx</code> export.</li>
-                    <li>• <strong>Assets &amp; Equipment Register</strong>: Track Cameras, Washers, Guard Gear &amp; IT Laptops with Issue/Return.</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Founder & Primary Contact -->
-      <section id="founder" class="inst-card inst-card-gold rounded-2xl p-7 sm:p-10">
-        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
-          <div class="flex flex-col sm:flex-row items-start sm:items-center gap-6">
-            <div class="w-24 h-24 sm:w-28 sm:h-28 shrink-0 rounded-2xl bg-gradient-to-br from-[#F97316] via-[#D946EF] to-[#38BDF8] p-[2px] shadow-lg">
+      <!-- 4. FOUNDER & CONTACT -->
+      <section id="founder" class="reveal inst-card rounded-2xl p-6 sm:p-8">
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div class="flex flex-col sm:flex-row items-start sm:items-center gap-5">
+            <div class="w-20 h-20 sm:w-24 sm:h-24 shrink-0 rounded-2xl bg-gradient-to-br from-[#F97316] via-[#D946EF] to-[#38BDF8] p-[2px]">
               <img
                 src="./assets/founder-tamilselvan.jpg"
                 alt="Tamilselvan N — Founder, Aurelia Business Solutions"
-                loading="eager"
                 class="w-full h-full rounded-[14px] object-cover object-top block"
               />
             </div>
-            <div class="space-y-2 max-w-2xl">
-              <span class="badge-gold">Founder &amp; Contact</span>
-              <h2 class="font-display text-2xl sm:text-3xl font-bold">Tamilselvan N</h2>
-              <div class="flex flex-wrap items-center gap-2 pt-0.5">
-                <span class="rounded-full border border-[#38BDF8]/35 bg-[#38BDF8]/12 px-3 py-1 text-[11px] font-medium text-[#7DD3FC]">
-                  UPSC CSE Veteran
-                </span>
-                <span class="rounded-full border border-[#F97316]/40 bg-[#F97316]/14 px-3 py-1 text-[11px] font-medium text-[#FFB36B]">
-                  Business Excellence Manager · Lotus Hyundai &amp; VinFast
-                </span>
-                <span class="rounded-full border border-white/20 bg-white/[0.06] px-3 py-1 text-[11px] font-medium text-white/85">
-                  📍 Coimbatore, Tamil Nadu
-                </span>
-              </div>
-              <p class="text-sm opacity-80 leading-relaxed pt-1">
-                Building systems that work on the ground &amp; opening real rooms for final-year builders. Combining disciplined analytical rigor with live automotive showroom leadership to deliver <strong>OneDesk 360</strong>, our multi-branch <strong>Car Dealership CRM</strong>, and <strong>Aurelia Launchpad</strong> — connecting ambitious students directly with industries, mentors, and venture capitalists.
+            <div class="space-y-1.5 max-w-xl">
+              <span class="font-mono-label text-[10px] uppercase tracking-[0.14em] text-[#FFB36B]">Founder &amp; Contact</span>
+              <h2 class="font-display text-2xl font-bold">Tamilselvan N</h2>
+              <p class="text-xs opacity-75">
+                UPSC CSE Veteran · Business Excellence Manager, Lotus Hyundai &amp; VinFast · Coimbatore, Tamil Nadu
+              </p>
+              <p class="text-xs sm:text-sm opacity-70 leading-relaxed pt-1">
+                Building systems that work on the ground &amp; opening real rooms for final-year builders.
               </p>
             </div>
           </div>
 
-          <div class="flex flex-col gap-2.5 w-full md:w-auto shrink-0 text-xs">
-            <a href="mailto:itamilselvannts@gmail.com?subject=Connect%20with%20Tamilselvan%20N%20%E2%80%94%20Aurelia%20Business%20Solutions" class="btn-gold px-5 py-2.5 text-center">
-              Email: itamilselvannts@gmail.com
+          <div class="flex flex-wrap md:flex-col gap-2.5 shrink-0 text-xs">
+            <a href="mailto:itamilselvannts@gmail.com" class="btn-gold px-5 py-2.5 text-center">
+              itamilselvannts@gmail.com
             </a>
             <a href="https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv" target="_blank" rel="noopener" class="btn-whatsapp px-5 py-2.5 text-center">
-              Join WhatsApp Projects Channel
-            </a>
-            <a href="./launchpad.html" class="btn-outline px-5 py-2.5 text-center">
-              Student Cohort Application →
+              WhatsApp Channel
             </a>
           </div>
         </div>
       </section>
 
-      <!-- Executive Footer -->
-      <footer id="contact" class="inst-card rounded-2xl p-6 sm:p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
-        <div class="flex items-center gap-4">
-          <img src="./assets/aurelia-logo.png" alt="Aurelia Business Solutions" class="w-12 h-12 object-contain logo-badge" />
-          <div>
-            <div class="font-display text-lg font-bold tracking-wide text-[#FF9E44]">Aurelia Business Solutions</div>
-            <div class="text-xs opacity-75">
-              Co-creating the future, powered by trust. &middot; OneDesk 360 &middot; Aurelia Launchpad
-            </div>
-          </div>
+      <!-- 5. MINIMAL FOOTER -->
+      <footer class="reveal border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs opacity-65">
+        <div class="flex items-center gap-2.5">
+          <img src="./assets/aurelia-logo.png" alt="Aurelia" class="w-6 h-6 object-contain logo-badge" />
+          <span>© 2026 Aurelia Business Solutions · Co-creating the future, powered by trust.</span>
         </div>
-
-        <div class="flex flex-wrap items-center gap-2.5 text-xs">
-          <a href="./launchpad.html" class="btn-gold px-4 py-2.5">
-            Apply (Students) →
-          </a>
-          <a
-            href="https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv"
-            target="_blank"
-            rel="noopener"
-            class="btn-whatsapp px-4 py-2.5"
-          >
-            Join WhatsApp Channel
-          </a>
-          <a
-            href="https://3idiots-studio-crm.vercel.app/login"
-            target="_blank"
-            rel="noopener"
-            class="btn-outline px-4 py-2.5"
-          >
-            Workspace Login
-          </a>
-          <a href="mailto:itamilselvannts@gmail.com" class="btn-outline px-4 py-2.5">
-            itamilselvannts@gmail.com
-          </a>
+        <div class="flex items-center gap-5">
+          <a href="./demo.html" class="hover:opacity-100 transition">Book Demo</a>
+          <a href="./launchpad.html" class="hover:opacity-100 transition">Launchpad Form</a>
+          <a href="mailto:itamilselvannts@gmail.com" class="hover:opacity-100 transition">Email</a>
         </div>
       </footer>
     </main>
