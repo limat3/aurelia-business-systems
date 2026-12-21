@@ -24,8 +24,13 @@
 
 | Engine | Who It Serves | Core Capabilities |
 | :--- | :--- | :--- |
-| **01 · Business Solutions Platform (OneDesk 360)** | Businesses, Agencies & Enterprises | Custom ERP, Sales CRM, WhatsApp/Meta Automation, Digital/IT Retainers, Events, Manpower Attendance & Payroll, GST Billing & P&L |
+| **01 · Business Solutions Platform (OneDesk 360)** | Businesses, Car Dealerships & Enterprises | Custom ERP, Sales CRM, **Car Dealership Suite** (Leads → Test Drives → Bookings → Stock → Service Follow-Up), WhatsApp/Meta Automation, Digital/IT, Events, Manpower, GST Billing & P&L |
 | **02 · Student ↔ Industry & VC Bridge (Aurelia Launchpad)** | Final-Year Students, Industries & VCs | Real-world cohort projects, live capstone briefs, mentorship, curated Demo Days, hiring pipelines & thesis-aligned VC deal flow |
+
+### Featured Vertical: OneDesk 360 — Car Dealership CRM
+- **End-to-end showroom lifecycle:** `Leads → Follow-Ups → Test Drives → Bookings & Quotes → Approvals → Stock → Service Follow-Up`
+- **Omnichannel lead capture:** Meta Lead Ads, WhatsApp inbox, Google & Voice AI post-call logging
+- **Multi-branch dealer comfort:** Replaces scattered Excel sheets & missed calls with one role-based showroom system, DMS CSV/Excel import, and private document vault
 
 ---
 
