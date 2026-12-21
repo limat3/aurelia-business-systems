@@ -38,4 +38,21 @@
       });
     });
   }
+
+  // Corporate Domain Expertise Tab Switcher
+  const corpTabs = document.querySelectorAll("[data-corp-tab]");
+  const corpPanels = document.querySelectorAll("[data-corp-panel]");
+  corpTabs.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const target = btn.getAttribute("data-corp-tab");
+      corpTabs.forEach((t) => {
+        const active = t.getAttribute("data-corp-tab") === target;
+        t.classList.toggle("active", active);
+        t.setAttribute("aria-selected", active ? "true" : "false");
+      });
+      corpPanels.forEach((p) => {
+        p.classList.toggle("active", p.getAttribute("data-corp-panel") === target);
+      });
+    });
+  });
 })();

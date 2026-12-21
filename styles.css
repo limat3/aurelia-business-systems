@@ -376,3 +376,36 @@ html.light-slate .inst-input {
   color: var(--text);
   background: rgba(56, 189, 248, 0.12);
 }
+
+/* Corporate Domain Expertise Tabs */
+.corp-tab {
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.04);
+  padding: 7px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.corp-tab:hover {
+  color: var(--text);
+  border-color: rgba(249, 115, 22, 0.45);
+}
+
+.corp-tab.active {
+  color: #1d0518;
+  background: linear-gradient(135deg, #f97316, #ff9e44);
+  border-color: transparent;
+}
+
+.corp-panel {
+  display: none;
+}
+
+.corp-panel.active {
+  display: grid;
+  animation: panelFade 0.25s ease;
+}
