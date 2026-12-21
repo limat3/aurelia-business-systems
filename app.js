@@ -108,4 +108,52 @@
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("resize", onScroll, { passive: true });
   }
+
+  // Left-Side Vertical Milestone Progress Rail
+  const milestoneFill = document.getElementById("milestone-fill");
+  const milestoneItems = Array.from(document.querySelectorAll(".milestone-item"));
+  if (milestoneFill && milestoneItems.length) {
+    const sections = milestoneItems
+      .map((item) => ({
+        item,
+        el: document.getElementById(item.getAttribute("data-milestone") || ""),
+      }))
+      .filter((s) => s.el);
+
+    let mTicking = false;
+    const updateMilestones = () => {
+      const scrollTop = window.scrollY || 0;
+      const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      const pct = Math.max(0, Math.min(100, (scrollTop / maxScroll) * 100));
+      milestoneFill.style.height = `${pct.toFixed(1)}%`;
+
+      const anchorY = scrollTop + window.innerHeight * 0.34;
+      let activeIdx = 0;
+      for (let i = 0; i < sections.length; i++) {
+        if (sections[i].el.offsetTop <= anchorY) {
+          activeIdx = i;
+        }
+      }
+      if (scrollTop + window.innerHeight >= document.documentElement.scrollHeight - 40) {
+        activeIdx = sections.length - 1;
+      }
+
+      sections.forEach((s, idx) => {
+        s.item.classList.toggle("is-active", idx === activeIdx);
+        s.item.classList.toggle("is-passed", idx < activeIdx);
+      });
+      mTicking = false;
+    };
+
+    const onMilestoneScroll = () => {
+      if (!mTicking) {
+        mTicking = true;
+        requestAnimationFrame(updateMilestones);
+      }
+    };
+
+    updateMilestones();
+    window.addEventListener("scroll", onMilestoneScroll, { passive: true });
+    window.addEventListener("resize", onMilestoneScroll, { passive: true });
+  }
 })();

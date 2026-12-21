@@ -449,3 +449,119 @@ html.light-slate .inst-input {
     transform: none !important;
   }
 }
+
+/* Left-Side Vertical Milestone Progress Rail (Desktop xl+ / wide screens) */
+.milestone-rail {
+  display: none;
+}
+
+@media (min-width: 1280px) {
+  .milestone-rail {
+    display: flex;
+    align-items: center;
+    position: fixed;
+    left: 28px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 40;
+    pointer-events: auto;
+  }
+}
+
+.milestone-track {
+  position: absolute;
+  left: 5px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+}
+
+html.light-slate .milestone-track {
+  background: rgba(34, 8, 30, 0.14);
+}
+
+.milestone-fill {
+  width: 100%;
+  height: 0%;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f97316 0%, #d946ef 52%, #38bdf8 100%);
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.45);
+  transition: height 0.12s linear;
+}
+
+.milestone-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  position: relative;
+}
+
+.milestone-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--text-muted);
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.milestone-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  background: #1d0518;
+  transition: all 0.25s ease;
+  flex-shrink: 0;
+}
+
+html.light-slate .milestone-dot {
+  border-color: rgba(34, 8, 30, 0.28);
+  background: #fdf8f4;
+}
+
+.milestone-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  opacity: 0.62;
+  transition: opacity 0.2s ease, color 0.2s ease;
+}
+
+.milestone-item:hover {
+  color: var(--text);
+}
+
+.milestone-item:hover .milestone-label {
+  opacity: 1;
+}
+
+.milestone-item.is-passed .milestone-dot {
+  border-color: #38bdf8;
+  background: #38bdf8;
+}
+
+.milestone-item.is-active {
+  color: var(--text);
+}
+
+.milestone-item.is-active .milestone-dot {
+  border-color: #ff9e44;
+  background: linear-gradient(135deg, #f97316, #38bdf8);
+  box-shadow: 0 0 0 4px rgba(249, 115, 22, 0.22), 0 0 14px rgba(56, 189, 248, 0.65);
+  transform: scale(1.18);
+}
+
+.milestone-item.is-active .milestone-label {
+  opacity: 1;
+  font-weight: 600;
+  background: linear-gradient(90deg, #ff9e44, #38bdf8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
