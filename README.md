@@ -24,13 +24,13 @@
 
 | Engine | Who It Serves | Core Capabilities |
 | :--- | :--- | :--- |
-| **01 · Business Growth & Systems (3 Core Domains)** | Automotive, SMEs, Startups & Enterprises | **01 · Digital Engines & Custom CRM** (Websites, CRM & workflow tools) · **02 · Trend-Led Content & Growth** (Reels, marketing in-house/outsourced, influencers, SEO/SEM) · **03 · Experiences & Workforce** (Events & manpower hiring) |
-| **02 · Student ↔ Industry & VC Bridge (Aurelia Launchpad)** | Final-Year Students, Industries & VCs | Real-world cohort projects, live capstone briefs, mentorship, curated Demo Days, hiring pipelines & thesis-aligned VC deal flow |
+| **01 · Corporate Solutions (Three Core Domains)** | Automotive, SMEs, Startups & Enterprises | **01 · Build & Automate** (Websites & custom CRM tools) · **02 · Viral Content & Performance Marketing** (Reels, marketing in-house/outsourced, influencers, SEO & SEM) · **03 · Live Events & Talent Supply** (Event management & manpower hiring) |
+| **02 · Aurelia Launchpad** | Final-Year Students, Industries & VCs | Structured cohort enabling final-year builders to demonstrate execution directly to industry executives and venture investors |
 
-### The Cherry on Top (Live Sample): OneDesk 360 — Car Dealership CRM
-A flagship sample build showcasing our team's end-to-end execution capacity (shown with sample demo data only):
-- Performance-based CRM auto-assign, WhatsApp broadcast, Meta ROI, ETBR rating, VIN stock & yard aging, HRMS, and 8 PM Manager Digest
-- Watch the 2K walkthrough: [View Sample Showcase →](https://limat3.github.io/aurelia-business-systems/#showcase)
+### Flagship Proof of Execution: Automotive CRM Sample
+A representative enterprise build showcasing our team's end-to-end engineering capacity (sample demonstration data only):
+- Performance-based CRM auto-assign, WhatsApp broadcast, Meta ROI, ETBR rating, VIN stock & yard aging, integrated HRMS, and 8 PM Manager Digest
+- Watch the 2K walkthrough: [View Sample Build →](https://limat3.github.io/aurelia-business-systems/#showcase)
 
 ---
 
