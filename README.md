@@ -24,13 +24,13 @@
 
 | Engine | Who It Serves | Core Capabilities |
 | :--- | :--- | :--- |
-| **01 · Business Solutions Platform (OneDesk 360)** | Businesses, Car Dealerships & Enterprises | Custom ERP, Sales CRM, **Car Dealership Suite** (Leads → Test Drives → Bookings → Stock → Service Follow-Up), WhatsApp/Meta Automation, Digital/IT, Events, Manpower, GST Billing & P&L |
+| **01 · Business Growth & Systems (3 Core Domains)** | Automotive, SMEs, Startups & Enterprises | **01 · Digital Engines & Custom CRM** (Websites, CRM & workflow tools) · **02 · Trend-Led Content & Growth** (Reels, marketing in-house/outsourced, influencers, SEO/SEM) · **03 · Experiences & Workforce** (Events & manpower hiring) |
 | **02 · Student ↔ Industry & VC Bridge (Aurelia Launchpad)** | Final-Year Students, Industries & VCs | Real-world cohort projects, live capstone briefs, mentorship, curated Demo Days, hiring pipelines & thesis-aligned VC deal flow |
 
-### Featured Vertical: OneDesk 360 — Car Dealership CRM
-- **End-to-end showroom lifecycle:** `Leads → Follow-Ups → Test Drives → Bookings & Quotes → Approvals → Stock → Service Follow-Up`
-- **Omnichannel lead capture:** Meta Lead Ads, WhatsApp inbox, Google & Voice AI post-call logging
-- **Multi-branch dealer comfort:** Replaces scattered Excel sheets & missed calls with one role-based showroom system, DMS CSV/Excel import, and private document vault
+### The Cherry on Top (Live Sample): OneDesk 360 — Car Dealership CRM
+A flagship sample build showcasing our team's end-to-end execution capacity (shown with sample demo data only):
+- Performance-based CRM auto-assign, WhatsApp broadcast, Meta ROI, ETBR rating, VIN stock & yard aging, HRMS, and 8 PM Manager Digest
+- Watch the 2K walkthrough: [View Sample Showcase →](https://limat3.github.io/aurelia-business-systems/#showcase)
 
 ---
 
