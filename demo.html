@@ -60,20 +60,20 @@
           Book Your <span class="text-[#38BDF8]">Car Dealership</span> Demo
         </h1>
         <p class="max-w-xl mx-auto text-sm sm:text-base opacity-75 leading-relaxed">
-          Verify your email with a quick OTP and schedule a live 30-minute Google Meet walkthrough with <strong>Tamilselvan N</strong> — connected directly to <code>itamilselvannts@gmail.com</code>.
+          Enter your showroom details to schedule a live 30-minute Google Meet walkthrough with <strong>Tamilselvan N</strong> — connected directly to <code>itamilselvannts@gmail.com</code>.
         </p>
       </header>
 
       <!-- Step Indicator -->
-      <div class="grid grid-cols-3 gap-2.5 text-center text-xs font-mono-label">
-        <div id="pill-step-1" class="rounded-full border border-[#38BDF8]/50 bg-[#38BDF8]/15 px-3 py-2 text-[#7DD3FC]">
+      <div class="grid grid-cols-2 gap-3 text-center text-xs font-mono-label max-w-md mx-auto">
+        <div id="pill-step-1" class="rounded-full border border-[#F97316]/60 bg-[#F97316]/20 px-3 py-2 text-[#FFB36B]">
           1 · Dealership Details
         </div>
-        <div id="pill-step-2" class="rounded-full border border-white/15 bg-white/[0.04] px-3 py-2 opacity-60">
+        <div id="pill-step-2" class="hidden rounded-full border border-white/15 bg-white/[0.04] px-3 py-2 opacity-60">
           2 · Email OTP
         </div>
         <div id="pill-step-3" class="rounded-full border border-white/15 bg-white/[0.04] px-3 py-2 opacity-60">
-          3 · Google Meet
+          2 · Google Meet
         </div>
       </div>
 
@@ -155,9 +155,9 @@
           </div>
 
           <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <span class="text-xs opacity-65">An OTP will be sent to verify your email before scheduling.</span>
+            <span class="text-xs opacity-65">Instant Google Meet invite · No spam, direct with Tamilselvan N.</span>
             <button id="send-otp-btn" type="submit" class="btn-gold px-7 py-3 text-sm">
-              Send Email OTP →
+              Continue to Google Meet →
             </button>
           </div>
         </form>
@@ -254,6 +254,8 @@
         const GOOGLE_CALENDAR_BOOKING_URL = "";
         const OTP_API_BASE = "https://3idiots-studio-crm.vercel.app";
         const HOST_EMAIL = "itamilselvannts@gmail.com";
+        // Flip to true after deploying /api/demo/* and setting RESEND_API_KEY in Vercel
+        const ENABLE_EMAIL_OTP = false;
 
         const step1 = document.getElementById("step-1");
         const step2 = document.getElementById("step-2");
@@ -414,6 +416,11 @@
           if (chosenDay === 0) return showErr(error1, "Demos run Monday to Saturday — please choose another date.");
 
           bookingData = data;
+          if (!ENABLE_EMAIL_OTP) {
+            openGoogleMeetStep(false);
+            return;
+          }
+
           sendOtpBtn.disabled = true;
           sendOtpBtn.textContent = "Sending OTP...";
 
@@ -422,7 +429,7 @@
           await requestOtp();
 
           sendOtpBtn.disabled = false;
-          sendOtpBtn.textContent = "Send Email OTP →";
+          sendOtpBtn.textContent = "Continue to Google Meet →";
         });
 
         document.getElementById("edit-details-btn").addEventListener("click", () => setActiveStep(1));
