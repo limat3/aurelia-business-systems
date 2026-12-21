@@ -8,117 +8,162 @@
   let w = (canvas.width = window.innerWidth);
   let h = (canvas.height = window.innerHeight);
 
-  let mouseX = w * 0.5;
-  let mouseY = h * 0.35;
-  let targetX = mouseX;
-  let targetY = mouseY;
+  const PALETTE = [
+    { r: 56, g: 189, b: 248 },  // electric cyan
+    { r: 249, g: 115, b: 22 },  // flame orange
+    { r: 217, g: 70, b: 239 },  // magenta rim
+    { r: 255, g: 179, b: 107 }, // warm amber
+  ];
+
+  const mouse = { x: -9999, y: -9999, active: false };
+  const LINK_DIST = 148;
+  const CURSOR_LINK_DIST = 185;
+
+  function calcCount() {
+    const area = w * h;
+    return Math.max(42, Math.min(92, Math.round(area / 19500)));
+  }
+
+  let nodes = [];
+  function seedNodes() {
+    const count = calcCount();
+    nodes = [];
+    for (let i = 0; i < count; i++) {
+      const col = PALETTE[i % PALETTE.length];
+      nodes.push({
+        x: Math.random() * w,
+        y: Math.random() * h,
+        vx: (Math.random() - 0.5) * 0.48,
+        vy: (Math.random() - 0.5) * 0.48,
+        radius: 1.8 + Math.random() * 2.1,
+        pulse: Math.random() * Math.PI * 2,
+        color: col,
+      });
+    }
+  }
+
+  seedNodes();
 
   window.addEventListener("resize", () => {
     w = canvas.width = window.innerWidth;
     h = canvas.height = window.innerHeight;
+    seedNodes();
   });
 
   window.addEventListener(
     "mousemove",
     (e) => {
-      targetX = e.clientX;
-      targetY = e.clientY;
+      mouse.x = e.clientX;
+      mouse.y = e.clientY;
+      mouse.active = true;
     },
     { passive: true }
   );
 
-  // Flowing Silk Aurora Ribbons (Plum, Flame Orange, Electric Cyan, Magenta)
-  const ribbons = [
-    { color: "249, 115, 22", amp: 95, freq: 0.0018, speed: 0.00055, yBase: 0.24, alpha: 0.22, width: 220 },
-    { color: "56, 189, 248", amp: 115, freq: 0.0015, speed: -0.00048, yBase: 0.44, alpha: 0.21, width: 250 },
-    { color: "217, 70, 239", amp: 105, freq: 0.0021, speed: 0.00042, yBase: 0.66, alpha: 0.19, width: 230 },
-    { color: "255, 158, 68", amp: 80, freq: 0.0024, speed: -0.00062, yBase: 0.84, alpha: 0.17, width: 190 },
-  ];
+  window.addEventListener("mouseleave", () => {
+    mouse.active = false;
+  });
 
-  // Subtle ambient energy orbs that drift and gently respond to cursor
-  const orbs = [
-    { x: 0.16, y: 0.2, r: 0.34, color: "249, 115, 22", speed: 0.00032, phase: 0 },
-    { x: 0.84, y: 0.26, r: 0.36, color: "56, 189, 248", speed: 0.00028, phase: 2.1 },
-    { x: 0.56, y: 0.82, r: 0.32, color: "217, 70, 239", speed: 0.00035, phase: 4.2 },
-  ];
-
-  function drawFrame(t) {
-    // Smooth cursor lerp
-    mouseX += (targetX - mouseX) * 0.05;
-    mouseY += (targetY - mouseY) * 0.05;
-
+  function draw() {
     const isLight = document.documentElement.classList.contains("light-slate");
     ctx.clearRect(0, 0, w, h);
 
-    const alphaScale = isLight ? 0.45 : 1.0;
+    const lineAlphaScale = isLight ? 0.48 : 0.72;
+    const nodeAlphaScale = isLight ? 0.72 : 0.92;
+    const now = performance.now() * 0.0022;
 
-    // 1. Drifting Silk Aurora Orbs
-    ctx.globalCompositeOperation = isLight ? "source-over" : "screen";
-    for (const o of orbs) {
-      const driftX = Math.sin(t * o.speed + o.phase) * w * 0.08;
-      const driftY = Math.cos(t * o.speed * 0.9 + o.phase) * h * 0.07;
-      const pullX = (mouseX - w * 0.5) * 0.09;
-      const pullY = (mouseY - h * 0.5) * 0.09;
-      const cx = o.x * w + driftX + pullX;
-      const cy = o.y * h + driftY + pullY;
-      const rad = Math.max(w, h) * o.r;
+    // Move nodes smoothly
+    for (const n of nodes) {
+      if (!reduceMotion) {
+        n.x += n.vx;
+        n.y += n.vy;
 
-      const grad = ctx.createRadialGradient(cx, cy, 0, cx, cy, rad);
-      grad.addColorStop(0, `rgba(${o.color}, ${(0.24 * alphaScale).toFixed(3)})`);
-      grad.addColorStop(0.5, `rgba(${o.color}, ${(0.08 * alphaScale).toFixed(3)})`);
-      grad.addColorStop(1, `rgba(${o.color}, 0)`);
-      ctx.fillStyle = grad;
-      ctx.fillRect(0, 0, w, h);
+        // Gentle bounce inside viewport
+        if (n.x < 0 || n.x > w) n.vx *= -1;
+        if (n.y < 0 || n.y > h) n.vy *= -1;
+
+        // Subtle elastic attraction toward active cursor
+        if (mouse.active) {
+          const dx = mouse.x - n.x;
+          const dy = mouse.y - n.y;
+          const dist = Math.hypot(dx, dy);
+          if (dist < CURSOR_LINK_DIST && dist > 36) {
+            n.x += (dx / dist) * 0.35;
+            n.y += (dy / dist) * 0.35;
+          }
+        }
+      }
     }
 
-    // 2. Luminous Silk Mesh Waves reacting smoothly to mouse position
-    const steps = 40;
-    for (let rIdx = 0; rIdx < ribbons.length; rIdx++) {
-      const r = ribbons[rIdx];
-      const baseY = r.yBase * h;
-
-      ctx.beginPath();
-      for (let i = 0; i <= steps; i++) {
-        const x = (i / steps) * w;
-        const dx = x - mouseX;
-        const dy = baseY - mouseY;
+    // Draw connecting constellation lines
+    for (let i = 0; i < nodes.length; i++) {
+      const a = nodes[i];
+      for (let j = i + 1; j < nodes.length; j++) {
+        const b = nodes[j];
+        const dx = a.x - b.x;
+        const dy = a.y - b.y;
         const dist = Math.hypot(dx, dy);
-        // Smooth wave bend pulled gently toward cursor
-        const cursorInfluence = Math.exp(-(dist * dist) / (2 * 280 * 280)) * 58 * (mouseY > baseY ? 1 : -1);
-        const wave =
-          Math.sin(x * r.freq + t * r.speed + rIdx * 1.4) * r.amp +
-          Math.cos(x * r.freq * 1.9 - t * r.speed * 1.3) * (r.amp * 0.35) +
-          cursorInfluence;
-        const y = baseY + wave;
-        if (i === 0) ctx.moveTo(x, y);
-        else ctx.lineTo(x, y);
+        if (dist < LINK_DIST) {
+          const strength = (1 - dist / LINK_DIST) * 0.36 * lineAlphaScale;
+          const grad = ctx.createLinearGradient(a.x, a.y, b.x, b.y);
+          grad.addColorStop(0, `rgba(${a.color.r}, ${a.color.g}, ${a.color.b}, ${strength.toFixed(3)})`);
+          grad.addColorStop(1, `rgba(${b.color.r}, ${b.color.g}, ${b.color.b}, ${strength.toFixed(3)})`);
+          ctx.beginPath();
+          ctx.moveTo(a.x, a.y);
+          ctx.lineTo(b.x, b.y);
+          ctx.strokeStyle = grad;
+          ctx.lineWidth = 1;
+          ctx.stroke();
+        }
       }
 
-      ctx.lineWidth = r.width;
-      ctx.lineCap = "round";
-      ctx.strokeStyle = `rgba(${r.color}, ${(r.alpha * alphaScale * 0.55).toFixed(3)})`;
-      ctx.stroke();
-
-      // Razor-thin luminous silk edge highlight
-      ctx.lineWidth = 1.6;
-      ctx.strokeStyle = `rgba(${r.color}, ${(r.alpha * alphaScale * 1.9).toFixed(3)})`;
-      ctx.stroke();
+      // Dynamic laser threads snapping straight to the cursor
+      if (mouse.active) {
+        const dx = mouse.x - a.x;
+        const dy = mouse.y - a.y;
+        const dist = Math.hypot(dx, dy);
+        if (dist < CURSOR_LINK_DIST) {
+          const s = (1 - dist / CURSOR_LINK_DIST) * 0.62 * lineAlphaScale;
+          ctx.beginPath();
+          ctx.moveTo(a.x, a.y);
+          ctx.lineTo(mouse.x, mouse.y);
+          ctx.strokeStyle = `rgba(${a.color.r}, ${a.color.g}, ${a.color.b}, ${s.toFixed(3)})`;
+          ctx.lineWidth = 1.25;
+          ctx.stroke();
+        }
+      }
     }
 
-    // 3. Soft interactive cursor aura glow
-    const aura = ctx.createRadialGradient(mouseX, mouseY, 0, mouseX, mouseY, 210);
-    aura.addColorStop(0, `rgba(255, 158, 68, ${(0.12 * alphaScale).toFixed(3)})`);
-    aura.addColorStop(0.55, `rgba(56, 189, 248, ${(0.07 * alphaScale).toFixed(3)})`);
-    aura.addColorStop(1, "rgba(56, 189, 248, 0)");
-    ctx.fillStyle = aura;
-    ctx.fillRect(0, 0, w, h);
+    // Draw crisp glowing nodes
+    for (const n of nodes) {
+      const breathe = 0.78 + 0.22 * Math.sin(now + n.pulse);
+      const r = n.radius * breathe;
 
-    ctx.globalCompositeOperation = "source-over";
+      // Soft outer halo
+      ctx.beginPath();
+      ctx.arc(n.x, n.y, r * 3.2, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(${n.color.r}, ${n.color.g}, ${n.color.b}, ${(0.12 * nodeAlphaScale).toFixed(3)})`;
+      ctx.fill();
+
+      // Core node
+      ctx.beginPath();
+      ctx.arc(n.x, n.y, r, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(${n.color.r}, ${n.color.g}, ${n.color.b}, ${(0.9 * nodeAlphaScale).toFixed(3)})`;
+      ctx.fill();
+    }
+
+    // Subtle cursor node dot
+    if (mouse.active) {
+      ctx.beginPath();
+      ctx.arc(mouse.x, mouse.y, 2.6, 0, Math.PI * 2);
+      ctx.fillStyle = isLight ? "rgba(249, 115, 22, 0.75)" : "rgba(255, 255, 255, 0.85)";
+      ctx.fill();
+    }
 
     if (!reduceMotion) {
-      requestAnimationFrame(drawFrame);
+      requestAnimationFrame(draw);
     }
   }
 
-  requestAnimationFrame(drawFrame);
+  requestAnimationFrame(draw);
 })();
