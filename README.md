@@ -48,7 +48,7 @@
 ## Founder & Contact
 
 **Tamilselvan N** — Founder, **Aurelia Business Solutions**
-- **UPSC CSE Veteran** · **Business Excellence Manager — Lotus Hyundai & VinFast**
+- **UPSC CSE Veteran** · **Business Excellence Manager — Lotus Hyundai & VinFast** · **Coimbatore, Tamil Nadu**
 - Building operational business software (**OneDesk 360** & multi-branch **Car Dealership CRM**) and **Aurelia Launchpad** (connecting final-year students with industries, mentors & VCs).
 - Email: [itamilselvannts@gmail.com](mailto:itamilselvannts@gmail.com)
 - WhatsApp Projects Channel: [Join here →](https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv)
