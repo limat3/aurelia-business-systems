@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Book a Car Dealership Demo — Aurelia Business Solutions</title>
+    <title>Schedule a Google Meet — Aurelia Business Solutions</title>
     <meta
       name="description"
-      content="Schedule a 30-minute Google Meet demo of the OneDesk 360 Car Dealership CRM (Leads → Test Drives → Bookings → Stock → Service Follow-Up) with Tamilselvan N."
+      content="Schedule a 30-minute Google Meet with Tamilselvan N for Car Dealership CRM, Corporate Domain Expertise (Marketing, Influencers, SEO/SEM, Reels, Websites, Hiring, Events), or Aurelia Launchpad."
     />
     <link rel="icon" type="image/png" href="./assets/aurelia-logo.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -34,8 +34,8 @@
         </a>
 
         <div class="flex items-center gap-2.5">
-          <a href="./#dealership" class="text-xs font-medium text-white/75 hover:text-white transition px-2">
-            ← Back to Dealership CRM
+          <a href="./" class="text-xs font-medium text-white/75 hover:text-white transition px-2">
+            ← Back to Home
           </a>
           <a
             href="https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv"
@@ -53,49 +53,75 @@
       <!-- Hero -->
       <header class="text-center space-y-3">
         <div class="flex flex-wrap items-center justify-center gap-2">
-          <span class="badge-cyan">30-Min Google Meet Demo</span>
+          <span class="badge-cyan">Google Calendar + Meet Link</span>
           <span class="badge-gold">Mon–Sat · 10:00 AM – 6:30 PM IST</span>
         </div>
         <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-tight">
-          Book Your <span class="text-[#38BDF8]">Car Dealership</span> Demo
+          Schedule Your <span class="text-[#38BDF8]">Google Meet</span>
         </h1>
         <p class="max-w-xl mx-auto text-sm sm:text-base opacity-75 leading-relaxed">
-          Pick your preferred date and time to schedule a live 30-minute Google Meet walkthrough directly on <strong>Tamilselvan N</strong>'s Google Calendar (<code>itamilselvannts@gmail.com</code>).
+          Book a 30-minute live call with <strong>Tamilselvan N</strong> (<code>itamilselvannts@gmail.com</code>) for <strong>Car Dealership CRM</strong>, <strong>Corporate Solutions</strong>, or <strong>Aurelia Launchpad</strong> — and generate your Google Meet link in one click.
         </p>
       </header>
 
       <!-- Step Indicator -->
       <div class="grid grid-cols-2 gap-3 text-center text-xs font-mono-label max-w-md mx-auto">
         <div id="pill-step-1" class="rounded-full border border-[#F97316]/60 bg-[#F97316]/20 px-3 py-2 text-[#FFB36B]">
-          1 · Dealership Details
+          1 · Meeting Details
         </div>
         <div id="pill-step-2" class="rounded-full border border-white/15 bg-white/[0.04] px-3 py-2 opacity-60">
-          2 · Google Calendar + Meet
+          2 · Generate Meet Link
         </div>
       </div>
 
-      <!-- STEP 1: Dealership Details -->
+      <!-- STEP 1: Meeting Details (All Services) -->
       <section id="step-1" class="inst-card inst-card-cyan rounded-2xl p-6 sm:p-8">
-        <form id="demo-details-form" class="space-y-5" novalidate>
+        <form id="meet-form" class="space-y-5" novalidate>
           <div class="border-b border-white/10 pb-4">
-            <h2 class="font-display text-2xl font-bold">Tell us about your showroom</h2>
-            <p class="text-xs opacity-70 mt-1">We'll prepare the live Google Meet walkthrough around your branch setup.</p>
+            <h2 class="font-display text-2xl font-bold">Select what you'd like to discuss</h2>
+            <p class="text-xs opacity-70 mt-1">We'll pre-fill your Google Calendar invite and prepare the exact walkthrough.</p>
           </div>
 
           <div id="error-1" role="alert" class="hidden rounded-xl border border-rose-500/40 bg-rose-500/10 px-4 py-3 text-sm text-rose-200"></div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="sm:col-span-2">
+              <label for="topic" class="inst-label">Meeting Topic / Service *</label>
+              <select id="topic" name="topic" class="inst-input">
+                <optgroup label="Business Solutions &amp; Software">
+                  <option value="Car Dealership CRM (OneDesk 360)">Car Dealership CRM (OneDesk 360 — Leads to Service)</option>
+                  <option value="Website Building">Website Building &amp; Lead Funnels</option>
+                </optgroup>
+                <optgroup label="Corporate · Domain Expertise">
+                  <option value="Marketing (In-House &amp; Outsourcing)">Marketing — In-House Setup &amp; Managed Outsourcing</option>
+                  <option value="Influencer Marketing">Influencer Marketing</option>
+                  <option value="SEO &amp; SEM">SEO &amp; SEM (Search &amp; Paid Ads)</option>
+                  <option value="Content Creation &amp; Reels Making">Content Creation &amp; Reels Making</option>
+                  <option value="Manpower Hiring">Manpower Hiring (In-House / Outsourced)</option>
+                  <option value="Event Management">Event Management &amp; Brand Activations</option>
+                  <option value="Multiple Corporate Services">Multiple Corporate Services / Custom Retainer</option>
+                </optgroup>
+                <optgroup label="Talent &amp; Venture Ecosystem">
+                  <option value="Aurelia Launchpad — Final-Year Students">Aurelia Launchpad — Final-Year Students</option>
+                  <option value="Aurelia Launchpad — Industry / VC Partner">Aurelia Launchpad — Industry / VC Partner</option>
+                </optgroup>
+                <optgroup label="Other">
+                  <option value="General Partnership / Inquiry">General Partnership / Inquiry</option>
+                </optgroup>
+              </select>
+            </div>
+
             <div>
-              <label for="ownerName" class="inst-label">Owner / Manager Name *</label>
-              <input id="ownerName" name="ownerName" type="text" required placeholder="e.g. Rajesh Kumar" class="inst-input" />
+              <label for="fullName" class="inst-label">Your Name *</label>
+              <input id="fullName" name="fullName" type="text" required placeholder="e.g. Rajesh Kumar" class="inst-input" />
             </div>
             <div>
-              <label for="dealershipName" class="inst-label">Dealership Name *</label>
-              <input id="dealershipName" name="dealershipName" type="text" required placeholder="e.g. Apex Motors" class="inst-input" />
+              <label for="company" class="inst-label">Company / Dealership / College *</label>
+              <input id="company" name="company" type="text" required placeholder="e.g. Apex Motors / Startup / College" class="inst-input" />
             </div>
             <div>
               <label for="email" class="inst-label">Email Address (for Meet Invite) *</label>
-              <input id="email" name="email" type="email" required placeholder="owner@dealership.com" class="inst-input" />
+              <input id="email" name="email" type="email" required placeholder="you@company.com" class="inst-input" />
             </div>
             <div>
               <label for="phone" class="inst-label">Phone / WhatsApp Number *</label>
@@ -106,12 +132,14 @@
               <input id="city" name="city" type="text" required placeholder="e.g. Coimbatore" class="inst-input" />
             </div>
             <div>
-              <label for="branches" class="inst-label">Number of Branches / Showrooms *</label>
-              <select id="branches" name="branches" class="inst-input">
-                <option value="1 Showroom">1 Showroom</option>
-                <option value="2–3 Branches">2–3 Branches</option>
-                <option value="4–10 Branches">4–10 Branches</option>
-                <option value="10+ Branches">10+ Branches</option>
+              <label for="engagementModel" class="inst-label">Preferred Model (Optional)</label>
+              <select id="engagementModel" name="engagementModel" class="inst-input">
+                <option value="Not sure yet — discuss on call">Not sure yet — discuss on call</option>
+                <option value="Managed Outsourcing / Retainer">Managed Outsourcing / Retainer</option>
+                <option value="Dedicated In-House Setup">Dedicated In-House Team Setup</option>
+                <option value="Software / Product Demo">Software / Product Demo</option>
+                <option value="Project-Based Engagement">Project-Based Engagement</option>
+                <option value="Student / Mentor / VC Collaboration">Student / Mentor / VC Collaboration</option>
               </select>
             </div>
             <div>
@@ -140,48 +168,48 @@
           </div>
 
           <div>
-            <label for="painPoint" class="inst-label">Current Primary Pain Point *</label>
-            <select id="painPoint" name="painPoint" class="inst-input">
-              <option value="Leads & Enquiry Tracking">Leads &amp; Enquiry Tracking (Meta / WhatsApp / Walk-ins)</option>
-              <option value="Follow-Ups & Missed Callbacks">Follow-Ups &amp; Missed Callbacks</option>
-              <option value="Test Drives & Showroom Coordination">Test Drives &amp; Showroom Coordination</option>
-              <option value="Bookings, Quotes & Stock">Bookings, Quotes, Approvals &amp; Stock</option>
-              <option value="Service Follow-Up & Retention">Post-Delivery Service Follow-Up &amp; Retention</option>
-              <option value="Multi-Branch Management & Reports">Multi-Branch Management &amp; Live Reports</option>
-            </select>
+            <label for="notes" class="inst-label">Goals / Brief Notes (Optional)</label>
+            <textarea id="notes" name="notes" rows="2" placeholder="Branch count, roles to hire, campaign goals, or questions for the call..." class="inst-input"></textarea>
           </div>
 
           <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <span class="text-xs opacity-65">Direct Google Calendar + Meet invite · Connected to Tamilselvan N.</span>
+            <span class="text-xs opacity-65">Direct Google Calendar invite · Meet link auto-generated in 1 click.</span>
             <button type="submit" class="btn-gold px-7 py-3 text-sm">
-              Schedule Google Meet →
+              Generate Google Meet Invite →
             </button>
           </div>
         </form>
       </section>
 
-      <!-- STEP 2: Direct Google Calendar & Meet Booking -->
+      <!-- STEP 2: Generate Google Meet Link & Confirm -->
       <section id="step-2" class="hidden inst-card inst-card-cyan rounded-2xl p-6 sm:p-8 space-y-6">
         <div class="text-center space-y-2">
           <div class="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-2xl border border-[#38BDF8]/40 bg-[#38BDF8]/15 text-[#7DD3FC] text-xl">
             ✓
           </div>
-          <h2 class="font-display text-3xl font-bold">Confirm Your Google Meet Slot</h2>
+          <h2 class="font-display text-3xl font-bold">Generate Your Google Meet Link</h2>
           <p class="text-sm opacity-80">
-            Click below to open Google Calendar with your slot and <strong>itamilselvannts@gmail.com</strong> pre-filled.
+            Your invite is ready with <strong>itamilselvannts@gmail.com</strong> and your chosen topic pre-filled.
           </p>
         </div>
 
         <div id="booking-summary" class="rounded-xl border border-white/12 bg-black/25 p-5 text-xs space-y-2 leading-relaxed"></div>
 
-        <!-- Optional Google Calendar Appointment Schedule Embed -->
+        <!-- Clear 3-Step Meet Link Instructions -->
+        <div class="rounded-xl border border-[#38BDF8]/30 bg-[#38BDF8]/10 p-4 text-xs leading-relaxed text-[#E0F2FE]">
+          <strong class="text-[#7DD3FC]">How to generate the Google Meet link:</strong><br />
+          1. Click <strong>Open Google Calendar + Meet Link</strong> below.<br />
+          2. Inside Google Calendar, click <strong>“Add Google Meet video conferencing”</strong> (auto-added if enabled).<br />
+          3. Click <strong>Save → Send</strong> — Google emails the live Meet link to both you and <strong>itamilselvannts@gmail.com</strong>!
+        </div>
+
         <div id="gcal-embed-wrap" class="hidden rounded-2xl overflow-hidden border border-white/15 bg-white">
           <iframe id="gcal-embed" title="Google Calendar Appointment Schedule" class="w-full h-[620px]" frameborder="0"></iframe>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
           <a id="gcal-template-link" href="#" target="_blank" rel="noopener" class="btn-cyan px-6 py-3.5 text-sm text-center">
-            Open Google Calendar + Meet Invite →
+            Open Google Calendar + Meet Link →
           </a>
           <a id="mailto-confirm-link" href="#" class="btn-gold px-6 py-3.5 text-sm text-center">
             Email Summary to Tamilselvan N
@@ -204,7 +232,7 @@
     <script src="./blackhole.js"></script>
     <script>
       (function () {
-        // Optional: Paste your Google Calendar Appointment Schedule URL here to embed it directly in Step 2
+        // Optional: Paste your Google Calendar Appointment Schedule URL here to embed directly
         const GOOGLE_CALENDAR_BOOKING_URL = "";
         const HOST_EMAIL = "itamilselvannts@gmail.com";
 
@@ -212,8 +240,16 @@
         const step2 = document.getElementById("step-2");
         const pill1 = document.getElementById("pill-step-1");
         const pill2 = document.getElementById("pill-step-2");
-        const form = document.getElementById("demo-details-form");
+        const form = document.getElementById("meet-form");
         const error1 = document.getElementById("error-1");
+        const topicSelect = document.getElementById("topic");
+
+        // Auto-select topic from URL query (?topic=corporate | dealership | launchpad)
+        const params = new URLSearchParams(window.location.search);
+        const tParam = (params.get("topic") || "").toLowerCase();
+        if (tParam === "corporate") topicSelect.value = "Multiple Corporate Services";
+        else if (tParam === "launchpad") topicSelect.value = "Aurelia Launchpad — Final-Year Students";
+        else if (tParam === "dealership") topicSelect.value = "Car Dealership CRM (OneDesk 360)";
 
         // Default date to tomorrow (skip Sunday)
         const dateInput = document.getElementById("demoDate");
@@ -257,50 +293,53 @@
           error1.classList.add("hidden");
 
           const data = {
-            ownerName: form.ownerName.value.trim(),
-            dealershipName: form.dealershipName.value.trim(),
+            topic: form.topic.value,
+            fullName: form.fullName.value.trim(),
+            company: form.company.value.trim(),
             email: form.email.value.trim().toLowerCase(),
             phone: form.phone.value.trim(),
             city: form.city.value.trim(),
-            branches: form.branches.value,
+            engagementModel: form.engagementModel.value,
             demoDate: form.demoDate.value,
             demoSlot: form.demoSlot.value,
-            painPoint: form.painPoint.value,
+            notes: form.notes.value.trim(),
           };
 
-          if (data.ownerName.length < 2) return showErr("Please enter your name.");
-          if (data.dealershipName.length < 2) return showErr("Please enter your dealership name.");
+          if (data.fullName.length < 2) return showErr("Please enter your name.");
+          if (data.company.length < 2) return showErr("Please enter your company, dealership, or college name.");
           if (!data.email.includes("@")) return showErr("Please enter a valid email address.");
           if (data.phone.length < 10) return showErr("Please enter a valid phone / WhatsApp number.");
           if (data.city.length < 2) return showErr("Please enter your city.");
-          if (!data.demoDate) return showErr("Please pick a preferred demo date.");
+          if (!data.demoDate) return showErr("Please pick a preferred date.");
           const chosenDay = new Date(data.demoDate + "T00:00:00").getDay();
-          if (chosenDay === 0) return showErr("Demos run Monday to Saturday — please choose another date.");
+          if (chosenDay === 0) return showErr("Meetings run Monday to Saturday — please choose another date.");
 
           const summaryText =
-            "Dealership: " + data.dealershipName + " (" + data.branches + ")\n" +
-            "Contact: " + data.ownerName + " · " + data.phone + "\n" +
+            "Topic: " + data.topic + "\n" +
+            "Organization: " + data.company + "\n" +
+            "Contact: " + data.fullName + " · " + data.phone + "\n" +
             "Email: " + data.email + "\n" +
             "City: " + data.city + "\n" +
-            "Slot: " + data.demoDate + " at " + data.demoSlot + " IST (30 min)\n" +
-            "Focus Area: " + data.painPoint;
+            "Model: " + data.engagementModel + "\n" +
+            "Slot: " + data.demoDate + " at " + data.demoSlot + " IST (30 min)" +
+            (data.notes ? "\nNotes: " + data.notes : "");
 
           document.getElementById("booking-summary").innerHTML =
-            "<div class='font-mono-label text-[11px] uppercase tracking-wider text-[#FF9E44] mb-1'>Google Meet Demo Summary</div>" +
+            "<div class='font-mono-label text-[11px] uppercase tracking-wider text-[#FF9E44] mb-1'>Google Meet Summary</div>" +
             "<div class='whitespace-pre-line opacity-85'>" + summaryText.replace(/</g, "&lt;") + "</div>";
 
-          const videoUrl = "https://limat3.github.io/aurelia-business-systems/assets/dealership-crm-promo.mp4";
-          const interactiveUrl = "https://limat3.github.io/aurelia-business-systems/#dealership";
-          const inviteDetails =
-            summaryText +
-            "\n\nWatch the 22s Car Dealership CRM Demo Video:\n" + videoUrl +
-            "\n\nInteractive Preview:\n" + interactiveUrl +
-            "\n\nBooked via Aurelia Business Solutions.";
+          let inviteDetails = summaryText;
+          if (data.topic.includes("Car Dealership CRM")) {
+            inviteDetails +=
+              "\n\nWatch the 2K Car Dealership CRM Demo Video:\nhttps://limat3.github.io/aurelia-business-systems/assets/dealership-crm-promo.mp4?v=2k" +
+              "\n\nInteractive Preview:\nhttps://limat3.github.io/aurelia-business-systems/#dealership";
+          }
+          inviteDetails += "\n\nScheduled via Aurelia Business Solutions (Google Meet).";
 
           const dates = toGoogleUtcStamp(data.demoDate, data.demoSlot);
           const gcalUrl =
             "https://calendar.google.com/calendar/render?action=TEMPLATE" +
-            "&text=" + encodeURIComponent("OneDesk 360 Car Dealership Demo — " + data.dealershipName) +
+            "&text=" + encodeURIComponent(data.topic + " — " + data.company + " × Aurelia") +
             "&dates=" + encodeURIComponent(dates) +
             "&details=" + encodeURIComponent(inviteDetails) +
             "&add=" + encodeURIComponent(HOST_EMAIL + "," + data.email);
@@ -309,8 +348,8 @@
 
           const mailtoUrl =
             "mailto:" + HOST_EMAIL +
-            "?subject=" + encodeURIComponent("Dealership Demo — " + data.dealershipName + " (" + data.demoDate + " " + data.demoSlot + " IST)") +
-            "&body=" + encodeURIComponent(inviteDetails + "\n\nPlease confirm the Google Meet invite.");
+            "?subject=" + encodeURIComponent("Google Meet Request — " + data.topic + " (" + data.company + ")") +
+            "&body=" + encodeURIComponent(inviteDetails + "\n\nPlease confirm the Google Meet link.");
           document.getElementById("mailto-confirm-link").href = mailtoUrl;
 
           if (GOOGLE_CALENDAR_BOOKING_URL) {
