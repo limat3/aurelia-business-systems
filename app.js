@@ -1,5 +1,5 @@
 (function () {
-  // Live IST Clock in macOS Menu Bar
+  // Live IST Clock in Header
   const clockEl = document.getElementById("ist-clock");
   function updateClock() {
     if (!clockEl) return;
@@ -14,12 +14,12 @@
   updateClock();
   setInterval(updateClock, 15000);
 
-  // Platinum / Obsidian Theme Toggle
+  // Navy Dark / Slate Light Toggle
   const themeBtn = document.getElementById("toggle-theme");
   if (themeBtn) {
     themeBtn.addEventListener("click", () => {
-      const isDark = document.documentElement.classList.toggle("dark-obsidian");
-      themeBtn.textContent = isDark ? "Platinum" : "Obsidian";
+      const isLight = document.documentElement.classList.toggle("light-slate");
+      themeBtn.textContent = isLight ? "Navy Dark" : "Slate Light";
     });
   }
 
@@ -47,12 +47,12 @@
     });
   });
 
-  // Animated Live-UI Loops ("GIF-like" interactive demonstrations)
+  // Live Pipeline Ticker
   const pipelineStages = [
-    { stage: "Enquiry", brand: "Kovai Motors", value: "₹2,40,000", badge: "HOT" },
-    { stage: "Pitch & Quote", brand: "Verve Retail", value: "₹4,85,000", badge: "SENT" },
-    { stage: "Contracted", brand: "Brookefields Mall", value: "₹6,50,000", badge: "SIGNED" },
-    { stage: "Live Delivery", brand: "Apex Hospitals", value: "₹9,20,000", badge: "ACTIVE" },
+    { stage: "ENGINE 01 · ENQUIRY", brand: "Kovai Motors", value: "₹2,40,000", badge: "HOT" },
+    { stage: "ENGINE 01 · RETAINER", brand: "Verve Retail", value: "₹4,85,000", badge: "ACTIVE" },
+    { stage: "ENGINE 02 · DEMO DAY", brand: "Cohort 01 Finalists", value: "Industry Briefs", badge: "VETTED" },
+    { stage: "ENGINE 02 · VC ACCESS", brand: "Thesis-Aligned Intros", value: "Founder Track", badge: "CURATED" },
   ];
   let pIdx = 0;
   const pipeEl = document.getElementById("live-pipeline-ticker");
@@ -63,23 +63,24 @@
       pipeEl.innerHTML = `
         <div class="flex items-center justify-between gap-3">
           <div>
-            <div class="text-[11px] text-[#F5D076] font-semibold uppercase tracking-wider">${item.stage}</div>
-            <div class="text-sm font-bold text-white mt-0.5">${item.brand}</div>
+            <div class="text-[10px] font-mono-label text-[#38BDF8] font-medium uppercase tracking-wider">${item.stage}</div>
+            <div class="text-sm font-semibold mt-0.5">${item.brand}</div>
           </div>
           <div class="text-right">
-            <div class="text-sm font-bold text-emerald-400">${item.value}</div>
-            <span class="inline-block rounded-full border border-[#D4AF37]/30 bg-[#D4AF37]/10 px-2 py-0.5 text-[10px] font-semibold text-[#F5D076]">${item.badge}</span>
+            <div class="text-sm font-semibold text-[#E5B95C]">${item.value}</div>
+            <span class="inline-block rounded border border-[#E5B95C]/35 bg-[#E5B95C]/10 px-2 py-0.5 text-[10px] font-mono-label text-[#E5B95C]">${item.badge}</span>
           </div>
         </div>
       `;
-    }, 2200);
+    }, 2400);
   }
 
+  // Live Automation Flow Ticker
   const autoSteps = [
     "IG Comment 'PRICE' detected → Auto-DM sent in 1.2s",
     "WhatsApp Lead captured → Qualified via 24h Drip Bot",
-    "YouTube Channel Synced → Creator Deal linked to CRM",
-    "Proposal Share Link opened → Client e-Signed & Tax Invoice issued",
+    "Student Demo Submitted → Routed to Industry & VC Review",
+    "Proposal Share Link signed → GST Tax Invoice issued",
   ];
   let aIdx = 0;
   const autoEl = document.getElementById("live-automation-ticker");
