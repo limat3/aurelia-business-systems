@@ -55,4 +55,57 @@
       });
     });
   });
+
+  // Scroll-Driven Banner -> Top-Left Navbar Logo Morph
+  const heroBanner = document.getElementById("hero-banner-morph");
+  const navBrand = document.getElementById("nav-brand");
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  if (heroBanner && navBrand && !reduceMotion) {
+    let ticking = false;
+
+    const updateMorph = () => {
+      const bannerHeight = heroBanner.offsetHeight || 360;
+      const start = 20;
+      const end = Math.max(220, bannerHeight * 0.82);
+      const y = window.scrollY || 0;
+      const raw = (y - start) / (end - start);
+      const p = Math.max(0, Math.min(1, raw));
+      // Smooth cubic ease-out
+      const e = 1 - Math.pow(1 - p, 3);
+
+      // Hero banner shrinks & glides gently toward top-left while fading out
+      const bScale = 1 - e * 0.72;
+      const bX = -e * 18;
+      const bY = -e * 28;
+      const bOpacity = Math.max(0, 1 - Math.pow(p, 1.35) * 1.15);
+
+      heroBanner.style.transform = `translate3d(${bX.toFixed(1)}px, ${bY.toFixed(1)}px, 0) scale(${bScale.toFixed(3)})`;
+      heroBanner.style.opacity = bOpacity.toFixed(3);
+
+      // Top-left logo & company name stays hidden until scroll begins, then morphs in cleanly
+      const nProgress = Math.max(0, Math.min(1, (p - 0.32) / 0.68));
+      const ne = 1 - Math.pow(1 - nProgress, 3);
+      const nScale = 0.84 + ne * 0.16;
+      const nX = -12 + ne * 12;
+      const nY = 4 - ne * 4;
+
+      navBrand.style.opacity = ne.toFixed(3);
+      navBrand.style.transform = `translate3d(${nX.toFixed(1)}px, ${nY.toFixed(1)}px, 0) scale(${nScale.toFixed(3)})`;
+      navBrand.classList.toggle("is-morphed", ne > 0.2);
+
+      ticking = false;
+    };
+
+    const onScroll = () => {
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(updateMorph);
+      }
+    };
+
+    updateMorph();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
+  }
 })();

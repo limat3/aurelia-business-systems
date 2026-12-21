@@ -409,3 +409,33 @@ html.light-slate .inst-input {
   display: grid;
   animation: panelFade 0.25s ease;
 }
+
+/* Scroll-Driven Banner -> Top-Left Logo Morph */
+.nav-brand {
+  opacity: 0;
+  transform: translate3d(-12px, 4px, 0) scale(0.86);
+  pointer-events: none;
+  will-change: opacity, transform;
+  transform-origin: left center;
+}
+
+.nav-brand.is-morphed {
+  pointer-events: auto;
+}
+
+.hero-banner-morph {
+  will-change: transform, opacity;
+  transform-origin: left top;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-brand {
+    opacity: 1 !important;
+    transform: none !important;
+    pointer-events: auto !important;
+  }
+  .hero-banner-morph {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
