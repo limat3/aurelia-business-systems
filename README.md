@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="./assets/aurelia-logo.svg" alt="Aurelia Business Systems Logo" width="56" height="56" />
+  <img src="./assets/aurelia-logo.png" alt="Aurelia Business Solutions Logo" width="72" height="72" />
   <br /><br />
-  <img src="./assets/aurelia-banner.jpg" alt="Aurelia Business Systems — Two Engines. One Ecosystem." width="100%" />
+  <img src="./assets/aurelia-banner.jpg" alt="Aurelia Business Solutions — Co-creating the future, powered by trust." width="100%" />
 
   <br /><br />
 
@@ -20,7 +20,7 @@
 
 ## Two Engines. One Ecosystem.
 
-**Aurelia Business Systems** operates at the intersection of **enterprise business software** and **venture-grade talent ecosystems**:
+**Aurelia Business Solutions** — *Co-creating the future, powered by trust.* We operate at the intersection of **enterprise business software** and **venture-grade talent ecosystems**:
 
 | Engine | Who It Serves | Core Capabilities |
 | :--- | :--- | :--- |

@@ -9,11 +9,11 @@
   let height = (canvas.height = window.innerHeight);
 
   const colors = [
-    "#FFD166", // warm sunlit gold
-    "#FF7A59", // ubuntu coral
-    "#38BDF8", // macOS sky cyan
+    "#F97316", // flame orange
+    "#FF9E44", // warm amber-orange
+    "#38BDF8", // electric cyan
+    "#D946EF", // magenta rim
     "#FFFFFF", // crisp starlight
-    "#C4B5FD", // soft twilight lavender
   ];
 
   const sparkles = [];
