@@ -45,6 +45,15 @@
 
 ---
 
+## Founder & Contact
+
+**Tamilselvan N** — Founder, **Aurelia Business Solutions**
+- Building operational business software (**OneDesk 360** & multi-branch **Car Dealership CRM**) and **Aurelia Launchpad** (connecting final-year students with industries, mentors & VCs).
+- Email: [itamilselvannts@gmail.com](mailto:itamilselvannts@gmail.com)
+- WhatsApp Projects Channel: [Join here →](https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv)
+
+---
+
 <div align="center">
   <a href="https://limat3.github.io/aurelia-business-systems/launchpad.html">
     <img src="https://img.shields.io/badge/Students-Apply_Cohort_01-0A0F1C?style=for-the-badge&color=E5B95C" alt="Apply" />
