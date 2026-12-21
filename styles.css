@@ -77,6 +77,16 @@ html.light-slate .institutional-bg {
     linear-gradient(135deg, #fff6f0 0%, #faf2f8 50%, #f0f8ff 100%);
 }
 
+/* Live Flowing Silk Aurora Mesh Canvas */
+#aurora-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: -1;
+}
+
 /* Sparkle Canvas */
 #blackhole-canvas {
   position: fixed;
