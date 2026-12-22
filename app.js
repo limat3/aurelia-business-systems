@@ -51,7 +51,9 @@
         t.setAttribute("aria-selected", active ? "true" : "false");
       });
       corpPanels.forEach((p) => {
-        p.classList.toggle("active", p.getAttribute("data-corp-panel") === target);
+        const isActive = p.getAttribute("data-corp-panel") === target;
+        p.classList.toggle("active", isActive);
+        p.hidden = !isActive;
       });
     });
   });

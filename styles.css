@@ -412,11 +412,11 @@ html.light-slate .inst-input {
 }
 
 .corp-panel {
-  display: none;
+  display: none !important;
 }
 
 .corp-panel.active {
-  display: grid;
+  display: grid !important;
   animation: panelFade 0.25s ease;
 }
 
