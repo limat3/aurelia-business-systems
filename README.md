@@ -6,7 +6,7 @@
   <br /><br />
 
   <a href="https://limat3.github.io/aurelia-business-systems/">
-    <img src="https://img.shields.io/badge/LIVE_PLATFORM-AURELIA_SYSTEMS-38BDF8?style=for-the-badge&labelColor=0A0F1C" alt="Visit Website" />
+    <img src="https://img.shields.io/badge/LIVE_PLATFORM-AURELIA_SOLUTIONS-38BDF8?style=for-the-badge&labelColor=0A0F1C" alt="Visit Website" />
   </a>
   <a href="https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv">
     <img src="https://img.shields.io/badge/JOIN_PROJECTS-WHATSAPP_CHANNEL-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0A0F1C" alt="Join WhatsApp Channel" />
